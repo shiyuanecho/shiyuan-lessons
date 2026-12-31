@@ -1,0 +1,150 @@
+{
+  "id": "小学-三年级上册-英语-人教版PEP三年级起点",
+  "stage": "小学",
+  "grade": 3,
+  "volume": "上册",
+  "grade_volume": "三年级上册",
+  "subject": "英语",
+  "edition": "人教版PEP三年级起点",
+  "units": [
+    "Unit 2 Different families",
+    "Unit 1 Making friends"
+  ],
+  "updated_at": "2026-12-31",
+  "file_count": 12,
+  "total_bytes": 50943,
+  "files": [
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2026-12-31-英语-Part A-Different families-课前预习卡.md",
+      "rel": "packs/小学/三年级上册/英语/人教版PEP三年级起点/preview/2026-12-31-英语-Part A-Different families-课前预习卡.md",
+      "title": "Part A：Different families · 课前预习卡",
+      "meta": "三年级上册 · 英语 · 人教版 PEP（三年级起点） · Unit 2 Different families · 课本 P16–P18 · 预制课本配套",
+      "bytes": 4615,
+      "sha256": "bf5ea39753a320b0cd7016613b816dff9d12ec03b4c9d250ec0d9184e3821b06"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2026-12-31-英语-Part A-Making friends-课前预习卡.md",
+      "rel": "packs/小学/三年级上册/英语/人教版PEP三年级起点/preview/2026-12-31-英语-Part A-Making friends-课前预习卡.md",
+      "title": "Part A：Making friends · 课前预习卡",
+      "meta": "三年级上册 · 英语 · 人教版 PEP（三年级起点） · Unit 1 Making friends · 课本 P4–P6 · 预制课本配套",
+      "bytes": 4543,
+      "sha256": "77acd55b3f10aa5bec2d0b6979a077fb083db7b48abdd1e2452575527dfbf306"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2026-12-31-英语-Part B-Different families-课前预习卡.md",
+      "rel": "packs/小学/三年级上册/英语/人教版PEP三年级起点/preview/2026-12-31-英语-Part B-Different families-课前预习卡.md",
+      "title": "Part B：Different families · 课前预习卡",
+      "meta": "三年级上册 · 英语 · 人教版 PEP（三年级起点） · Unit 2 Different families · 课本 P19–P21 · 预制课本配套",
+      "bytes": 4466,
+      "sha256": "15d7dcc90629eabf9258f84a037cdf822e26b3be07cf4f2d8c382a5eb858e2d6"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2026-12-31-英语-Part B-Making friends-课前预习卡.md",
+      "rel": "packs/小学/三年级上册/英语/人教版PEP三年级起点/preview/2026-12-31-英语-Part B-Making friends-课前预习卡.md",
+      "title": "Part B：Making friends · 课前预习卡",
+      "meta": "三年级上册 · 英语 · 人教版 PEP（三年级起点） · Unit 1 Making friends · 课本 P7–P9 · 预制课本配套",
+      "bytes": 4241,
+      "sha256": "863b3a4a1c482d603e3add4fce520b3ea16356a5f52fa9e82642001668f22710"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2026-12-31-英语-Part C-Different families-课前预习卡.md",
+      "rel": "packs/小学/三年级上册/英语/人教版PEP三年级起点/preview/2026-12-31-英语-Part C-Different families-课前预习卡.md",
+      "title": "Part C：Different families · 课前预习卡",
+      "meta": "三年级上册 · 英语 · 人教版 PEP（三年级起点） · Unit 2 Different families · 课本 P22–P25 · 预制课本配套",
+      "bytes": 4619,
+      "sha256": "c5ddcdfc535a51d83227c6d3459e8810e99290f4d4cbb51f233de90c6cb5f4c7"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2026-12-31-英语-Part C-Making friends-课前预习卡.md",
+      "rel": "packs/小学/三年级上册/英语/人教版PEP三年级起点/preview/2026-12-31-英语-Part C-Making friends-课前预习卡.md",
+      "title": "Part C：Making friends · 课前预习卡",
+      "meta": "三年级上册 · 英语 · 人教版 PEP（三年级起点） · Unit 1 Making friends · 课本 P10–P13 · 预制课本配套",
+      "bytes": 4487,
+      "sha256": "708eeaf9ea194d688c89793321179e8015f67c3876c15b2309e0bb32587f5b04"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2026-12-31-英语-Part A-Different families-学课讲义.md",
+      "rel": "packs/小学/三年级上册/英语/人教版PEP三年级起点/learn/2026-12-31-英语-Part A-Different families-学课讲义.md",
+      "title": "Part A：Different families · 新课讲义",
+      "meta": "三年级上册 · 英语 · 人教版 PEP（三年级起点） · Unit 2 Different families · 课本 P16–P18 · 预制课本配套",
+      "bytes": 4104,
+      "sha256": "84a3fd93445f9847482f5be5cd94ffdd4688b480299336401968ba65d8d7d7cd"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2026-12-31-英语-Part A-Making friends-学课讲义.md",
+      "rel": "packs/小学/三年级上册/英语/人教版PEP三年级起点/learn/2026-12-31-英语-Part A-Making friends-学课讲义.md",
+      "title": "Part A：Making friends · 新课讲义",
+      "meta": "三年级上册 · 英语 · 人教版 PEP（三年级起点） · Unit 1 Making friends · 课本 P4–P6 · 预制课本配套",
+      "bytes": 3936,
+      "sha256": "5d4fdb6718d12e8e21a209031303d17cb5dfd315ed68c8e07462e1db3f60204e"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2026-12-31-英语-Part B-Different families-学课讲义.md",
+      "rel": "packs/小学/三年级上册/英语/人教版PEP三年级起点/learn/2026-12-31-英语-Part B-Different families-学课讲义.md",
+      "title": "Part B：Different families · 新课讲义",
+      "meta": "三年级上册 · 英语 · 人教版 PEP（三年级起点） · Unit 2 Different families · 课本 P19–P21 · 预制课本配套",
+      "bytes": 4043,
+      "sha256": "a9ce33656dce99e68bd5e060b31421b3b3c99c2696a60c76f7e8b979fc2c5b4b"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2026-12-31-英语-Part B-Making friends-学课讲义.md",
+      "rel": "packs/小学/三年级上册/英语/人教版PEP三年级起点/learn/2026-12-31-英语-Part B-Making friends-学课讲义.md",
+      "title": "Part B：Making friends · 新课讲义",
+      "meta": "三年级上册 · 英语 · 人教版 PEP（三年级起点） · Unit 1 Making friends · 课本 P7–P9 · 预制课本配套",
+      "bytes": 3835,
+      "sha256": "1418a70c2b51493c8e44a66a8642aaaf4aa00b5180fb24d0cf1eb76570ad2e6a"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2026-12-31-英语-Part C-Different families-学课讲义.md",
+      "rel": "packs/小学/三年级上册/英语/人教版PEP三年级起点/learn/2026-12-31-英语-Part C-Different families-学课讲义.md",
+      "title": "Part C：Different families · 新课讲义",
+      "meta": "三年级上册 · 英语 · 人教版 PEP（三年级起点） · Unit 2 Different families · 课本 P22–P25 · 预制课本配套",
+      "bytes": 4069,
+      "sha256": "8926b2deb5cb02ba9c4aa1765a90d48dc024a29423d05c81d7f63f3cd209f152"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2026-12-31-英语-Part C-Making friends-学课讲义.md",
+      "rel": "packs/小学/三年级上册/英语/人教版PEP三年级起点/learn/2026-12-31-英语-Part C-Making friends-学课讲义.md",
+      "title": "Part C：Making friends · 新课讲义",
+      "meta": "三年级上册 · 英语 · 人教版 PEP（三年级起点） · Unit 1 Making friends · 课本 P10–P13 · 预制课本配套",
+      "bytes": 3985,
+      "sha256": "616c15779eb6a2766b54ae0189873dac0194bee29a5c325b371722364dcaa212"
+    }
+  ]
+}

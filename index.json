@@ -1,0 +1,63 @@
+{
+  "repo": "shiyuanecho/shiyuan-lessons",
+  "updated_at": "2026-12-31",
+  "pack_count": 3,
+  "total_files": 60,
+  "total_bytes": 273104,
+  "packs": [
+    {
+      "id": "小学-三年级上册-数学-人教版",
+      "stage": "小学",
+      "grade": 3,
+      "volume": "上册",
+      "grade_volume": "三年级上册",
+      "subject": "数学",
+      "edition": "人教版",
+      "units": [
+        "第二单元",
+        "第一单元"
+      ],
+      "manifest": "packs/小学/三年级上册/数学/人教版/manifest.json",
+      "file_count": 24,
+      "total_bytes": 100548,
+      "preview_count": 12,
+      "learn_count": 12
+    },
+    {
+      "id": "小学-三年级上册-英语-人教版PEP三年级起点",
+      "stage": "小学",
+      "grade": 3,
+      "volume": "上册",
+      "grade_volume": "三年级上册",
+      "subject": "英语",
+      "edition": "人教版PEP三年级起点",
+      "units": [
+        "Unit 2 Different families",
+        "Unit 1 Making friends"
+      ],
+      "manifest": "packs/小学/三年级上册/英语/人教版PEP三年级起点/manifest.json",
+      "file_count": 12,
+      "total_bytes": 50943,
+      "preview_count": 6,
+      "learn_count": 6
+    },
+    {
+      "id": "小学-三年级上册-语文-统编版",
+      "stage": "小学",
+      "grade": 3,
+      "volume": "上册",
+      "grade_volume": "三年级上册",
+      "subject": "语文",
+      "edition": "统编版",
+      "units": [
+        "第一单元",
+        "第二单元"
+      ],
+      "manifest": "packs/小学/三年级上册/语文/统编版/manifest.json",
+      "file_count": 24,
+      "total_bytes": 121613,
+      "preview_count": 12,
+      "learn_count": 12
+    }
+  ]
+}
