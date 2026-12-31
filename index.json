@@ -1,9 +1,9 @@
 {
   "repo": "shiyuanecho/shiyuan-lessons",
   "updated_at": "2026-12-31",
-  "pack_count": 6,
-  "total_files": 472,
-  "total_bytes": 2957652,
+  "pack_count": 9,
+  "total_files": 668,
+  "total_bytes": 4382038,
   "packs": [
     {
       "id": "小学-三年级上册-数学-人教版",
@@ -142,6 +142,75 @@
       "total_bytes": 702531,
       "preview_count": 47,
       "learn_count": 47
+    },
+    {
+      "id": "小学-四年级上册-数学-人教版",
+      "stage": "小学",
+      "grade": 4,
+      "volume": "上册",
+      "grade_volume": "四年级上册",
+      "subject": "数学",
+      "edition": "人教版",
+      "units": [
+        "第三单元",
+        "第四单元",
+        "第一单元",
+        "第六单元",
+        "第五单元",
+        "第二单元",
+        "第七单元"
+      ],
+      "manifest": "packs/小学/四年级上册/数学/人教版/manifest.json",
+      "file_count": 66,
+      "total_bytes": 467128,
+      "preview_count": 33,
+      "learn_count": 33
+    },
+    {
+      "id": "小学-四年级上册-英语-人教版PEP三年级起点",
+      "stage": "小学",
+      "grade": 4,
+      "volume": "上册",
+      "grade_volume": "四年级上册",
+      "subject": "英语",
+      "edition": "人教版PEP三年级起点",
+      "units": [
+        "Unit 6 Changing for the seasons",
+        "Unit 1 Helping at home",
+        "Unit 4 Helping in the community",
+        "Unit 2 My friends",
+        "Unit 3 Places we live in",
+        "Unit 5 The weather and us"
+      ],
+      "manifest": "packs/小学/四年级上册/英语/人教版PEP三年级起点/manifest.json",
+      "file_count": 38,
+      "total_bytes": 236556,
+      "preview_count": 19,
+      "learn_count": 19
+    },
+    {
+      "id": "小学-四年级上册-语文-统编版",
+      "stage": "小学",
+      "grade": 4,
+      "volume": "上册",
+      "grade_volume": "四年级上册",
+      "subject": "语文",
+      "edition": "统编版",
+      "units": [
+        "第二单元",
+        "第七单元",
+        "第八单元",
+        "第六单元",
+        "第三单元",
+        "第四单元",
+        "第一单元",
+        "第五单元"
+      ],
+      "manifest": "packs/小学/四年级上册/语文/统编版/manifest.json",
+      "file_count": 92,
+      "total_bytes": 720702,
+      "preview_count": 46,
+      "learn_count": 46
     }
   ]
 }
