@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-02",
   "scope": "小学/初中/高中 全版本 语文、数学、英语",
   "total_books": 591,
-  "done_books": 9,
+  "done_books": 12,
   "tier_stats": {
     "1": {
       "total": 101,
-      "done": 9
+      "done": 12
     },
     "2": {
       "total": 262,
@@ -405,10 +405,10 @@
       "subject": "语文",
       "edition": "统编版",
       "source_path": "小学/语文/统编版/义务教育教科书·语文四年级下册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "小学-四年级下册-语文-统编版",
+      "lessons": 40,
+      "files": 80
     },
     {
       "tier": 1,
@@ -419,10 +419,10 @@
       "subject": "数学",
       "edition": "人教版",
       "source_path": "小学/数学/人教版/义务教育教科书·数学四年级下册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "小学-四年级下册-数学-人教版",
+      "lessons": 27,
+      "files": 54
     },
     {
       "tier": 1,
@@ -433,10 +433,10 @@
       "subject": "英语",
       "edition": "人教版（PEP）（三年级起点）",
       "source_path": "小学/英语/人教版（PEP）（三年级起点）（主编：吴欣）/义务教育教科书·英语（三年级起点）四年级下册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "小学-四年级下册-英语-人教版PEP三年级起点",
+      "lessons": 19,
+      "files": 38
     },
     {
       "tier": 1,
