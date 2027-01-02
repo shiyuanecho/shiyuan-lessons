@@ -1,0 +1,132 @@
+{
+  "id": "高中-必修第二册-英语-人教版",
+  "stage": "高中",
+  "system": "六三",
+  "grade": 10,
+  "volume": "必修第二册",
+  "grade_volume": "必修第二册",
+  "subject": "英语",
+  "edition": "人教版",
+  "units": [
+    "Unit 1",
+    "Unit 2",
+    "Unit 3",
+    "Unit 4",
+    "Unit 5"
+  ],
+  "updated_at": "2027-01-03",
+  "file_count": 10,
+  "total_bytes": 107874,
+  "files": [
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-1-Cultural-Heritage-课前预习卡.md",
+      "rel": "packs/高中/必修第二册/英语/人教版/preview/2027-01-02-英语-Unit-1-Cultural-Heritage-课前预习卡.md",
+      "title": "Unit 1 Cultural Heritage · 课前预习卡",
+      "meta": "高中必修第二册 · 英语 · 人教版 · Unit 1 · 课本 P1–P12 · 预制课本配套",
+      "bytes": 9890,
+      "sha256": "59cc81955f4c4e776489e4142b753a5a88353816507e43ac1bd987d81dbaf4dc"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-2-Wildlife-Protection-课前预习卡.md",
+      "rel": "packs/高中/必修第二册/英语/人教版/preview/2027-01-02-英语-Unit-2-Wildlife-Protection-课前预习卡.md",
+      "title": "Unit 2 Wildlife Protection · 课前预习卡",
+      "meta": "高中必修第二册 · 英语 · 人教版 · Unit 2 · 课本 P13–P24 · 预制课本配套",
+      "bytes": 9450,
+      "sha256": "6aff289b0a6bb7ff8c9e4bec3922778c6898d2b08a243d6b769db7f03a8bc03f"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-3-The-Internet-课前预习卡.md",
+      "rel": "packs/高中/必修第二册/英语/人教版/preview/2027-01-02-英语-Unit-3-The-Internet-课前预习卡.md",
+      "title": "Unit 3 The Internet · 课前预习卡",
+      "meta": "高中必修第二册 · 英语 · 人教版 · Unit 3 · 课本 P25–P36 · 预制课本配套",
+      "bytes": 10030,
+      "sha256": "7e977b984bb991912d89289f339d1f8bbfc3d3f5e2c301a5f00fd2e26b0e6804"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-4-History-and-Traditions-课前预习卡.md",
+      "rel": "packs/高中/必修第二册/英语/人教版/preview/2027-01-02-英语-Unit-4-History-and-Traditions-课前预习卡.md",
+      "title": "Unit 4 History and Traditions · 课前预习卡",
+      "meta": "高中必修第二册 · 英语 · 人教版 · Unit 4 · 课本 P37–P48 · 预制课本配套",
+      "bytes": 9999,
+      "sha256": "abf45be6b33563b001d1aa0364adc7655522562547295eb6dadc6204a8102f03"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-5-Music-课前预习卡.md",
+      "rel": "packs/高中/必修第二册/英语/人教版/preview/2027-01-02-英语-Unit-5-Music-课前预习卡.md",
+      "title": "Unit 5 Music · 课前预习卡",
+      "meta": "高中必修第二册 · 英语 · 人教版 · Unit 5 · 课本 P49–P60 · 预制课本配套",
+      "bytes": 9887,
+      "sha256": "0ff0614bafc549803e2cbd5c930d6c668c8be271ac7e5c7513ad61a8c31d9cc7"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-1-Cultural-Heritage-学课讲义.md",
+      "rel": "packs/高中/必修第二册/英语/人教版/learn/2027-01-02-英语-Unit-1-Cultural-Heritage-学课讲义.md",
+      "title": "Unit 1 Cultural Heritage · 新课讲义",
+      "meta": "高中必修第二册 · 英语 · 人教版 · Unit 1 · 课本 P1–P12 · 预制课本配套",
+      "bytes": 12031,
+      "sha256": "8c8f2bb1a8a069e128d477a75b1cca7a8ceedacc7f0d7e479bf8affa72ad7d19"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-2-Wildlife-Protection-学课讲义.md",
+      "rel": "packs/高中/必修第二册/英语/人教版/learn/2027-01-02-英语-Unit-2-Wildlife-Protection-学课讲义.md",
+      "title": "Unit 2 Wildlife Protection · 新课讲义",
+      "meta": "高中必修第二册 · 英语 · 人教版 · Unit 2 · 课本 P13–P24 · 预制课本配套",
+      "bytes": 10459,
+      "sha256": "cab934d74996d4b7677cf1eb232c3e518ba39351d2fecc41793bc0007243fe90"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-3-The-Internet-学课讲义.md",
+      "rel": "packs/高中/必修第二册/英语/人教版/learn/2027-01-02-英语-Unit-3-The-Internet-学课讲义.md",
+      "title": "Unit 3 The Internet · 新课讲义",
+      "meta": "高中必修第二册 · 英语 · 人教版 · Unit 3 · 课本 P25–P36 · 预制课本配套",
+      "bytes": 11163,
+      "sha256": "0c28991ff5c185ae6208649c2f355727ed14873cc4dcfacc2b33eb91aa2eef8d"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-4-History-and-Traditions-学课讲义.md",
+      "rel": "packs/高中/必修第二册/英语/人教版/learn/2027-01-02-英语-Unit-4-History-and-Traditions-学课讲义.md",
+      "title": "Unit 4 History and Traditions · 新课讲义",
+      "meta": "高中必修第二册 · 英语 · 人教版 · Unit 4 · 课本 P37–P48 · 预制课本配套",
+      "bytes": 12560,
+      "sha256": "3b6abb865aa0495276050b3f77c01b874eedb3cdfc5c9d0005a102543d7aa5d9"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-5-Music-学课讲义.md",
+      "rel": "packs/高中/必修第二册/英语/人教版/learn/2027-01-02-英语-Unit-5-Music-学课讲义.md",
+      "title": "Unit 5 Music · 新课讲义",
+      "meta": "高中必修第二册 · 英语 · 人教版 · Unit 5 · 课本 P49–P60 · 预制课本配套",
+      "bytes": 12405,
+      "sha256": "8b1a663ab1919570eb6648a538e9e1eb9e82f2c2fa7876ea49e473f3dd1a60a2"
+    }
+  ]
+}

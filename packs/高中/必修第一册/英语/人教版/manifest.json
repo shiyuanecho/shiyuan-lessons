@@ -1,0 +1,154 @@
+{
+  "id": "高中-必修第一册-英语-人教版",
+  "stage": "高中",
+  "system": "六三",
+  "grade": 10,
+  "volume": "必修第一册",
+  "grade_volume": "必修第一册",
+  "subject": "英语",
+  "edition": "人教版",
+  "units": [
+    "Unit 1",
+    "Unit 2",
+    "Unit 3",
+    "Unit 4",
+    "Unit 5"
+  ],
+  "updated_at": "2027-01-03",
+  "file_count": 12,
+  "total_bytes": 120809,
+  "files": [
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-1-Teenage-Life-课前预习卡.md",
+      "rel": "packs/高中/必修第一册/英语/人教版/preview/2027-01-02-英语-Unit-1-Teenage-Life-课前预习卡.md",
+      "title": "Unit 1 Teenage Life · 课前预习卡",
+      "meta": "高中必修第一册 · 英语 · 人教版 · Unit 1 · 课本 P11–P22 · 预制课本配套",
+      "bytes": 9206,
+      "sha256": "0c2d487f1bdbea2bb8c3231b190f7158c397d2dcc9c8164d876b4d58686e8522"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-2-Travelling-Around-课前预习卡.md",
+      "rel": "packs/高中/必修第一册/英语/人教版/preview/2027-01-02-英语-Unit-2-Travelling-Around-课前预习卡.md",
+      "title": "Unit 2 Travelling Around · 课前预习卡",
+      "meta": "高中必修第一册 · 英语 · 人教版 · Unit 2 · 课本 P23–P34 · 预制课本配套",
+      "bytes": 9099,
+      "sha256": "095994fc6b3b3f2171a2b0c3c45799f880f01046d14cd86ef5c7ad30d213a742"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-3-Sports-and-Fitness-课前预习卡.md",
+      "rel": "packs/高中/必修第一册/英语/人教版/preview/2027-01-02-英语-Unit-3-Sports-and-Fitness-课前预习卡.md",
+      "title": "Unit 3 Sports and Fitness · 课前预习卡",
+      "meta": "高中必修第一册 · 英语 · 人教版 · Unit 3 · 课本 P35–P46 · 预制课本配套",
+      "bytes": 9115,
+      "sha256": "a553114486b3ac4aab8a0c005bb3fd24acf262c34a32c9384ccb6ab6edd21be8"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-4-Natural-Disasters-课前预习卡.md",
+      "rel": "packs/高中/必修第一册/英语/人教版/preview/2027-01-02-英语-Unit-4-Natural-Disasters-课前预习卡.md",
+      "title": "Unit 4 Natural Disasters · 课前预习卡",
+      "meta": "高中必修第一册 · 英语 · 人教版 · Unit 4 · 课本 P47–P58 · 预制课本配套",
+      "bytes": 9030,
+      "sha256": "b1e7c554648ec285a32d7b66cda6433372819d0901afed58752b02f1d4006b3e"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-5-Languages-Around-the-World-课前预习卡.md",
+      "rel": "packs/高中/必修第一册/英语/人教版/preview/2027-01-02-英语-Unit-5-Languages-Around-the-World-课前预习卡.md",
+      "title": "Unit 5 Languages Around the World · 课前预习卡",
+      "meta": "高中必修第一册 · 英语 · 人教版 · Unit 5 · 课本 P59–P70 · 预制课本配套",
+      "bytes": 9545,
+      "sha256": "6a929614bdbee3c9c09244f381a3aeb56b87629b9daec5a25b2c05b9c412ba33"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Welcome-Unit-First-Impressions-课前预习卡.md",
+      "rel": "packs/高中/必修第一册/英语/人教版/preview/2027-01-02-英语-Welcome-Unit-First-Impressions-课前预习卡.md",
+      "title": "Welcome Unit First Impressions · 课前预习卡",
+      "meta": "高中必修第一册 · 英语 · 人教版 · Welcome Unit · 课本 P1–P10 · 预制课本配套",
+      "bytes": 8691,
+      "sha256": "04f96e660848a41fa397e5ef86893925aa28a2eabecf7471c081e25ef128ca30"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-1-Teenage-Life-学课讲义.md",
+      "rel": "packs/高中/必修第一册/英语/人教版/learn/2027-01-02-英语-Unit-1-Teenage-Life-学课讲义.md",
+      "title": "Unit 1 Teenage Life · 新课讲义",
+      "meta": "高中必修第一册 · 英语 · 人教版 · Unit 1 · 课本 P11–P22 · 预制课本配套",
+      "bytes": 10785,
+      "sha256": "41693004476f7071581e5559a409cb6e5a21b2e2544cb94d397012d1f2a6764f"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-2-Travelling-Around-学课讲义.md",
+      "rel": "packs/高中/必修第一册/英语/人教版/learn/2027-01-02-英语-Unit-2-Travelling-Around-学课讲义.md",
+      "title": "Unit 2 Travelling Around · 新课讲义",
+      "meta": "高中必修第一册 · 英语 · 人教版 · Unit 2 · 课本 P23–P34 · 预制课本配套",
+      "bytes": 11492,
+      "sha256": "a4d08bb979fa6667c3e64c18c44e2005b397072b009cd67d49917a0a57cc516c"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-3-Sports-and-Fitness-学课讲义.md",
+      "rel": "packs/高中/必修第一册/英语/人教版/learn/2027-01-02-英语-Unit-3-Sports-and-Fitness-学课讲义.md",
+      "title": "Unit 3 Sports and Fitness · 新课讲义",
+      "meta": "高中必修第一册 · 英语 · 人教版 · Unit 3 · 课本 P35–P46 · 预制课本配套",
+      "bytes": 11321,
+      "sha256": "804cb4349e2964e75064e22a226710d8972fd63a680d8cefa896f770abc49bb8"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-4-Natural-Disasters-学课讲义.md",
+      "rel": "packs/高中/必修第一册/英语/人教版/learn/2027-01-02-英语-Unit-4-Natural-Disasters-学课讲义.md",
+      "title": "Unit 4 Natural Disasters · 新课讲义",
+      "meta": "高中必修第一册 · 英语 · 人教版 · Unit 4 · 课本 P47–P58 · 预制课本配套",
+      "bytes": 10937,
+      "sha256": "ba7ee13c380069faa041a3f6ea0ba796da8c64d2fb4a65dee0993f55ecae8e09"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-5-Languages-Around-the-World-学课讲义.md",
+      "rel": "packs/高中/必修第一册/英语/人教版/learn/2027-01-02-英语-Unit-5-Languages-Around-the-World-学课讲义.md",
+      "title": "Unit 5 Languages Around the World · 新课讲义",
+      "meta": "高中必修第一册 · 英语 · 人教版 · Unit 5 · 课本 P59–P70 · 预制课本配套",
+      "bytes": 11087,
+      "sha256": "128b5ff712ee94c43a276032a7c7df4dfe87886d716bb0fcf83ee310d8b83b52"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Welcome-Unit-First-Impressions-学课讲义.md",
+      "rel": "packs/高中/必修第一册/英语/人教版/learn/2027-01-02-英语-Welcome-Unit-First-Impressions-学课讲义.md",
+      "title": "Welcome Unit First Impressions · 新课讲义",
+      "meta": "高中必修第一册 · 英语 · 人教版 · Welcome Unit · 课本 P1–P10 · 预制课本配套",
+      "bytes": 10501,
+      "sha256": "7143b1ce0fd79d06da09234ac298645b2cc83a49bf1de4e34d9db4cc86a10eef"
+    }
+  ]
+}

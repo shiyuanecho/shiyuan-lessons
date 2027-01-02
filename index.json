@@ -1,9 +1,9 @@
 {
   "repo": "shiyuanecho/shiyuan-lessons",
-  "updated_at": "2027-01-02",
-  "pack_count": 59,
-  "total_files": 1856,
-  "total_bytes": 13377035,
+  "updated_at": "2027-01-03",
+  "pack_count": 66,
+  "total_files": 1928,
+  "total_bytes": 14170344,
   "packs": [
     {
       "id": "初中-七年级上册-数学-人教版",
@@ -1194,6 +1194,50 @@
       "learn_count": 6
     },
     {
+      "id": "高中-必修第一册-英语-人教版",
+      "stage": "高中",
+      "system": "六三",
+      "grade": 10,
+      "volume": "必修第一册",
+      "grade_volume": "必修第一册",
+      "subject": "英语",
+      "edition": "人教版",
+      "units": [
+        "Unit 1",
+        "Unit 2",
+        "Unit 3",
+        "Unit 4",
+        "Unit 5"
+      ],
+      "manifest": "packs/高中/必修第一册/英语/人教版/manifest.json",
+      "file_count": 12,
+      "total_bytes": 120809,
+      "preview_count": 6,
+      "learn_count": 6
+    },
+    {
+      "id": "高中-必修第三册-英语-人教版",
+      "stage": "高中",
+      "system": "六三",
+      "grade": 10,
+      "volume": "必修第三册",
+      "grade_volume": "必修第三册",
+      "subject": "英语",
+      "edition": "人教版",
+      "units": [
+        "Unit 1",
+        "Unit 2",
+        "Unit 3",
+        "Unit 4",
+        "Unit 5"
+      ],
+      "manifest": "packs/高中/必修第三册/英语/人教版/manifest.json",
+      "file_count": 10,
+      "total_bytes": 111338,
+      "preview_count": 5,
+      "learn_count": 5
+    },
+    {
       "id": "高中-必修第二册-数学-人教版（A版）",
       "stage": "高中",
       "system": "六三",
@@ -1206,6 +1250,28 @@
       "manifest": "packs/高中/必修第二册/数学/人教版（A版）/manifest.json",
       "file_count": 10,
       "total_bytes": 83092,
+      "preview_count": 5,
+      "learn_count": 5
+    },
+    {
+      "id": "高中-必修第二册-英语-人教版",
+      "stage": "高中",
+      "system": "六三",
+      "grade": 10,
+      "volume": "必修第二册",
+      "grade_volume": "必修第二册",
+      "subject": "英语",
+      "edition": "人教版",
+      "units": [
+        "Unit 1",
+        "Unit 2",
+        "Unit 3",
+        "Unit 4",
+        "Unit 5"
+      ],
+      "manifest": "packs/高中/必修第二册/英语/人教版/manifest.json",
+      "file_count": 10,
+      "total_bytes": 107874,
       "preview_count": 5,
       "learn_count": 5
     },
@@ -1289,6 +1355,28 @@
       "learn_count": 4
     },
     {
+      "id": "高中-选择性必修第一册-英语-人教版",
+      "stage": "高中",
+      "system": "六三",
+      "grade": 11,
+      "volume": "选择性必修第一册",
+      "grade_volume": "选择性必修第一册",
+      "subject": "英语",
+      "edition": "人教版",
+      "units": [
+        "Unit 1",
+        "Unit 2",
+        "Unit 3",
+        "Unit 4",
+        "Unit 5"
+      ],
+      "manifest": "packs/高中/选择性必修第一册/英语/人教版/manifest.json",
+      "file_count": 10,
+      "total_bytes": 109180,
+      "preview_count": 5,
+      "learn_count": 5
+    },
+    {
       "id": "高中-选择性必修第三册-数学-人教版（A版）",
       "stage": "高中",
       "system": "六三",
@@ -1305,6 +1393,28 @@
       "learn_count": 4
     },
     {
+      "id": "高中-选择性必修第三册-英语-人教版",
+      "stage": "高中",
+      "system": "六三",
+      "grade": 11,
+      "volume": "选择性必修第三册",
+      "grade_volume": "选择性必修第三册",
+      "subject": "英语",
+      "edition": "人教版",
+      "units": [
+        "Unit 1",
+        "Unit 2",
+        "Unit 3",
+        "Unit 4",
+        "Unit 5"
+      ],
+      "manifest": "packs/高中/选择性必修第三册/英语/人教版/manifest.json",
+      "file_count": 10,
+      "total_bytes": 112010,
+      "preview_count": 5,
+      "learn_count": 5
+    },
+    {
       "id": "高中-选择性必修第二册-数学-人教版（A版）",
       "stage": "高中",
       "system": "六三",
@@ -1319,6 +1429,50 @@
       "total_bytes": 68094,
       "preview_count": 4,
       "learn_count": 4
+    },
+    {
+      "id": "高中-选择性必修第二册-英语-人教版",
+      "stage": "高中",
+      "system": "六三",
+      "grade": 11,
+      "volume": "选择性必修第二册",
+      "grade_volume": "选择性必修第二册",
+      "subject": "英语",
+      "edition": "人教版",
+      "units": [
+        "Unit 1",
+        "Unit 2",
+        "Unit 3",
+        "Unit 4",
+        "Unit 5"
+      ],
+      "manifest": "packs/高中/选择性必修第二册/英语/人教版/manifest.json",
+      "file_count": 10,
+      "total_bytes": 112812,
+      "preview_count": 5,
+      "learn_count": 5
+    },
+    {
+      "id": "高中-选择性必修第四册-英语-人教版",
+      "stage": "高中",
+      "system": "六三",
+      "grade": 12,
+      "volume": "选择性必修第四册",
+      "grade_volume": "选择性必修第四册",
+      "subject": "英语",
+      "edition": "人教版",
+      "units": [
+        "Unit 1",
+        "Unit 2",
+        "Unit 3",
+        "Unit 4",
+        "Unit 5"
+      ],
+      "manifest": "packs/高中/选择性必修第四册/英语/人教版/manifest.json",
+      "file_count": 10,
+      "total_bytes": 119286,
+      "preview_count": 5,
+      "learn_count": 5
     }
   ]
 }

@@ -1,0 +1,132 @@
+{
+  "id": "高中-选择性必修第四册-英语-人教版",
+  "stage": "高中",
+  "system": "六三",
+  "grade": 12,
+  "volume": "选择性必修第四册",
+  "grade_volume": "选择性必修第四册",
+  "subject": "英语",
+  "edition": "人教版",
+  "units": [
+    "Unit 1",
+    "Unit 2",
+    "Unit 3",
+    "Unit 4",
+    "Unit 5"
+  ],
+  "updated_at": "2027-01-03",
+  "file_count": 10,
+  "total_bytes": 119286,
+  "files": [
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-1-Science-Fiction-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第四册/英语/人教版/preview/2027-01-02-英语-Unit-1-Science-Fiction-课前预习卡.md",
+      "title": "Unit 1 Science Fiction · 课前预习卡",
+      "meta": "高中选择性必修第四册 · 英语 · 人教版 · Unit 1 · 课本 P1–P12 · 预制课本配套",
+      "bytes": 11099,
+      "sha256": "83cba267ac0e9dbcf1f9232f5a326d88dcc00e2b317b19c928bd747b8554b7ed"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-2-Iconic-Attractions-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第四册/英语/人教版/preview/2027-01-02-英语-Unit-2-Iconic-Attractions-课前预习卡.md",
+      "title": "Unit 2 Iconic Attractions · 课前预习卡",
+      "meta": "高中选择性必修第四册 · 英语 · 人教版 · Unit 2 · 课本 P13–P24 · 预制课本配套",
+      "bytes": 12277,
+      "sha256": "8c73427d63e6aa332f807fa111817d0ec929a521ad4cabeebc50d324153f026e"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-3-Sea-Exploration-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第四册/英语/人教版/preview/2027-01-02-英语-Unit-3-Sea-Exploration-课前预习卡.md",
+      "title": "Unit 3 Sea Exploration · 课前预习卡",
+      "meta": "高中选择性必修第四册 · 英语 · 人教版 · Unit 3 · 课本 P25–P36 · 预制课本配套",
+      "bytes": 12165,
+      "sha256": "f311488357cffc752e4841d2108bec97483cc8903b7a382f2a496e2f6d01bda1"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-4-Sharing-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第四册/英语/人教版/preview/2027-01-02-英语-Unit-4-Sharing-课前预习卡.md",
+      "title": "Unit 4 Sharing · 课前预习卡",
+      "meta": "高中选择性必修第四册 · 英语 · 人教版 · Unit 4 · 课本 P37–P48 · 预制课本配套",
+      "bytes": 11210,
+      "sha256": "01f726855ff136b7f30f032b69d81f0174b3dcb35b1d7ab0501bd8707051bd81"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-5-Launching-Your-Career-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第四册/英语/人教版/preview/2027-01-02-英语-Unit-5-Launching-Your-Career-课前预习卡.md",
+      "title": "Unit 5 Launching Your Career · 课前预习卡",
+      "meta": "高中选择性必修第四册 · 英语 · 人教版 · Unit 5 · 课本 P49–P60 · 预制课本配套",
+      "bytes": 10540,
+      "sha256": "bd190e9f19335ca66f8c871ef49adbdb2360eed9bdbd3ebdde03c75bb77ab8fa"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-1-Science-Fiction-学课讲义.md",
+      "rel": "packs/高中/选择性必修第四册/英语/人教版/learn/2027-01-02-英语-Unit-1-Science-Fiction-学课讲义.md",
+      "title": "Unit 1 Science Fiction · 新课讲义",
+      "meta": "高中选择性必修第四册 · 英语 · 人教版 · Unit 1 · 课本 P1–P12 · 预制课本配套",
+      "bytes": 12045,
+      "sha256": "ac40009bc310ceb7694e1779acad82d6cfaba2a5b110345d8778aece9aa6e767"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-2-Iconic-Attractions-学课讲义.md",
+      "rel": "packs/高中/选择性必修第四册/英语/人教版/learn/2027-01-02-英语-Unit-2-Iconic-Attractions-学课讲义.md",
+      "title": "Unit 2 Iconic Attractions · 新课讲义",
+      "meta": "高中选择性必修第四册 · 英语 · 人教版 · Unit 2 · 课本 P13–P24 · 预制课本配套",
+      "bytes": 12284,
+      "sha256": "fb664bbdd1b533cba3b594569e20869e1041a6a2712a0295f80528bafe0bb940"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-3-Sea-Exploration-学课讲义.md",
+      "rel": "packs/高中/选择性必修第四册/英语/人教版/learn/2027-01-02-英语-Unit-3-Sea-Exploration-学课讲义.md",
+      "title": "Unit 3 Sea Exploration · 新课讲义",
+      "meta": "高中选择性必修第四册 · 英语 · 人教版 · Unit 3 · 课本 P25–P36 · 预制课本配套",
+      "bytes": 12425,
+      "sha256": "a20e00671602948cabaf5c0460e3cc15f422ba644e96f3a74d4860a3a72e3101"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-4-Sharing-学课讲义.md",
+      "rel": "packs/高中/选择性必修第四册/英语/人教版/learn/2027-01-02-英语-Unit-4-Sharing-学课讲义.md",
+      "title": "Unit 4 Sharing · 新课讲义",
+      "meta": "高中选择性必修第四册 · 英语 · 人教版 · Unit 4 · 课本 P37–P48 · 预制课本配套",
+      "bytes": 12150,
+      "sha256": "0f8d33c35c3c95b248cd69d694f1249fd124fca6061a4a8cc661c80bbe2adecc"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-5-Launching-Your-Career-学课讲义.md",
+      "rel": "packs/高中/选择性必修第四册/英语/人教版/learn/2027-01-02-英语-Unit-5-Launching-Your-Career-学课讲义.md",
+      "title": "Unit 5 Launching Your Career · 新课讲义",
+      "meta": "高中选择性必修第四册 · 英语 · 人教版 · Unit 5 · 课本 P49–P60 · 预制课本配套",
+      "bytes": 13091,
+      "sha256": "44ae6057a4922d4fdfba45ee44ca8c228caa3ae077d4656ecab0c03008932e55"
+    }
+  ]
+}

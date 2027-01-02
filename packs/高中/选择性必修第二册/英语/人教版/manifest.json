@@ -1,0 +1,132 @@
+{
+  "id": "高中-选择性必修第二册-英语-人教版",
+  "stage": "高中",
+  "system": "六三",
+  "grade": 11,
+  "volume": "选择性必修第二册",
+  "grade_volume": "选择性必修第二册",
+  "subject": "英语",
+  "edition": "人教版",
+  "units": [
+    "Unit 1",
+    "Unit 2",
+    "Unit 3",
+    "Unit 4",
+    "Unit 5"
+  ],
+  "updated_at": "2027-01-03",
+  "file_count": 10,
+  "total_bytes": 112812,
+  "files": [
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-1-Science-and-Scientists-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第二册/英语/人教版/preview/2027-01-02-英语-Unit-1-Science-and-Scientists-课前预习卡.md",
+      "title": "Unit 1 Science and Scientists · 课前预习卡",
+      "meta": "高中选择性必修第二册 · 英语 · 人教版 · Unit 1 · 课本 P1–P12 · 预制课本配套",
+      "bytes": 9566,
+      "sha256": "cfd7dcb928b61b29a7f1317ffc40427016bd335cd4cdf941afb179e4616fdf6a"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-2-Bridging-Cultures-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第二册/英语/人教版/preview/2027-01-02-英语-Unit-2-Bridging-Cultures-课前预习卡.md",
+      "title": "Unit 2 Bridging Cultures · 课前预习卡",
+      "meta": "高中选择性必修第二册 · 英语 · 人教版 · Unit 2 · 课本 P13–P24 · 预制课本配套",
+      "bytes": 9570,
+      "sha256": "66ec2d9b0ae9d1e2654c31a31d9c2021b86b933c78db645c6c4e26055891ca4b"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-3-Food-and-Culture-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第二册/英语/人教版/preview/2027-01-02-英语-Unit-3-Food-and-Culture-课前预习卡.md",
+      "title": "Unit 3 Food and Culture · 课前预习卡",
+      "meta": "高中选择性必修第二册 · 英语 · 人教版 · Unit 3 · 课本 P25–P36 · 预制课本配套",
+      "bytes": 9805,
+      "sha256": "bca1abea899baac35b9e4e9d5921846ffd4ddd7f2a2401451e2a7380867dd0b6"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-4-Journey-Across-a-Vast-Land-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第二册/英语/人教版/preview/2027-01-02-英语-Unit-4-Journey-Across-a-Vast-Land-课前预习卡.md",
+      "title": "Unit 4 Journey Across a Vast Land · 课前预习卡",
+      "meta": "高中选择性必修第二册 · 英语 · 人教版 · Unit 4 · 课本 P37–P48 · 预制课本配套",
+      "bytes": 11003,
+      "sha256": "a8dd7841723c48955115c3c6c13a6c7ff56b4fdaffbf047739487f0bc0d28d0e"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-5-First-Aid-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第二册/英语/人教版/preview/2027-01-02-英语-Unit-5-First-Aid-课前预习卡.md",
+      "title": "Unit 5 First Aid · 课前预习卡",
+      "meta": "高中选择性必修第二册 · 英语 · 人教版 · Unit 5 · 课本 P49–P60 · 预制课本配套",
+      "bytes": 11456,
+      "sha256": "b2446fb3cd5c5b5739d931a9d306db19c0e639d88ac18c934e4c06fd993b665c"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-1-Science-and-Scientists-学课讲义.md",
+      "rel": "packs/高中/选择性必修第二册/英语/人教版/learn/2027-01-02-英语-Unit-1-Science-and-Scientists-学课讲义.md",
+      "title": "Unit 1 Science and Scientists · 新课讲义",
+      "meta": "高中选择性必修第二册 · 英语 · 人教版 · Unit 1 · 课本 P1–P12 · 预制课本配套",
+      "bytes": 12657,
+      "sha256": "3c683044c822bd4912ea143d7e44cf16944a94a03a695e87ae4b28eeec02ab61"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-2-Bridging-Cultures-学课讲义.md",
+      "rel": "packs/高中/选择性必修第二册/英语/人教版/learn/2027-01-02-英语-Unit-2-Bridging-Cultures-学课讲义.md",
+      "title": "Unit 2 Bridging Cultures · 新课讲义",
+      "meta": "高中选择性必修第二册 · 英语 · 人教版 · Unit 2 · 课本 P13–P24 · 预制课本配套",
+      "bytes": 12578,
+      "sha256": "fd6d82106ab115bf581ccd9158d4636abf698166dcc45253186c218a50bbc7ab"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-3-Food-and-Culture-学课讲义.md",
+      "rel": "packs/高中/选择性必修第二册/英语/人教版/learn/2027-01-02-英语-Unit-3-Food-and-Culture-学课讲义.md",
+      "title": "Unit 3 Food and Culture · 新课讲义",
+      "meta": "高中选择性必修第二册 · 英语 · 人教版 · Unit 3 · 课本 P25–P36 · 预制课本配套",
+      "bytes": 11281,
+      "sha256": "09a05ff4f2fa7951ba5d67a5b5aa9ee3e4152aa7a91a6012d7adca7aaef3631d"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-4-Journey-Across-a-Vast-Land-学课讲义.md",
+      "rel": "packs/高中/选择性必修第二册/英语/人教版/learn/2027-01-02-英语-Unit-4-Journey-Across-a-Vast-Land-学课讲义.md",
+      "title": "Unit 4 Journey Across a Vast Land · 新课讲义",
+      "meta": "高中选择性必修第二册 · 英语 · 人教版 · Unit 4 · 课本 P37–P48 · 预制课本配套",
+      "bytes": 11923,
+      "sha256": "2d97328b3aad2b6068322ea33929c401257be31dc44aa605bb24f9b4562d97db"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-5-First-Aid-学课讲义.md",
+      "rel": "packs/高中/选择性必修第二册/英语/人教版/learn/2027-01-02-英语-Unit-5-First-Aid-学课讲义.md",
+      "title": "Unit 5 First Aid · 新课讲义",
+      "meta": "高中选择性必修第二册 · 英语 · 人教版 · Unit 5 · 课本 P49–P60 · 预制课本配套",
+      "bytes": 12973,
+      "sha256": "4f6f78f8fdd0a879f63ae8f2bdeafe9deab778e615401331d7e7277a5a6cedfe"
+    }
+  ]
+}

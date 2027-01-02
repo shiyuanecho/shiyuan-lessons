@@ -1,0 +1,132 @@
+{
+  "id": "高中-选择性必修第一册-英语-人教版",
+  "stage": "高中",
+  "system": "六三",
+  "grade": 11,
+  "volume": "选择性必修第一册",
+  "grade_volume": "选择性必修第一册",
+  "subject": "英语",
+  "edition": "人教版",
+  "units": [
+    "Unit 1",
+    "Unit 2",
+    "Unit 3",
+    "Unit 4",
+    "Unit 5"
+  ],
+  "updated_at": "2027-01-03",
+  "file_count": 10,
+  "total_bytes": 109180,
+  "files": [
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-1-People-of-Achievement-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第一册/英语/人教版/preview/2027-01-02-英语-Unit-1-People-of-Achievement-课前预习卡.md",
+      "title": "Unit 1 People of Achievement · 课前预习卡",
+      "meta": "高中选择性必修第一册 · 英语 · 人教版 · Unit 1 · 课本 P1–P12 · 预制课本配套",
+      "bytes": 9870,
+      "sha256": "38d0198fef528b2d42e6be03b3239e1f9f32975a58b3e5fa03f2f5f6998c9c2b"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-2-Looking-into-the-Future-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第一册/英语/人教版/preview/2027-01-02-英语-Unit-2-Looking-into-the-Future-课前预习卡.md",
+      "title": "Unit 2 Looking into the Future · 课前预习卡",
+      "meta": "高中选择性必修第一册 · 英语 · 人教版 · Unit 2 · 课本 P13–P24 · 预制课本配套",
+      "bytes": 10176,
+      "sha256": "e92168c9b60013813162d02f2d39d501e892a799560ddf813cd7e7010baade57"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-3-Fascinating-Parks-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第一册/英语/人教版/preview/2027-01-02-英语-Unit-3-Fascinating-Parks-课前预习卡.md",
+      "title": "Unit 3 Fascinating Parks · 课前预习卡",
+      "meta": "高中选择性必修第一册 · 英语 · 人教版 · Unit 3 · 课本 P25–P36 · 预制课本配套",
+      "bytes": 10502,
+      "sha256": "46eb908cbed45464c6c122ab4fdbaa9d475116ece51b62fda137b1f27e320fa5"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-4-Body-Language-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第一册/英语/人教版/preview/2027-01-02-英语-Unit-4-Body-Language-课前预习卡.md",
+      "title": "Unit 4 Body Language · 课前预习卡",
+      "meta": "高中选择性必修第一册 · 英语 · 人教版 · Unit 4 · 课本 P37–P48 · 预制课本配套",
+      "bytes": 10474,
+      "sha256": "e2d9c1b74d003a47fb80fea545471cd7d46c96023c004dd250f3cd86767cd55d"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-5-Working-the-Land-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第一册/英语/人教版/preview/2027-01-02-英语-Unit-5-Working-the-Land-课前预习卡.md",
+      "title": "Unit 5 Working the Land · 课前预习卡",
+      "meta": "高中选择性必修第一册 · 英语 · 人教版 · Unit 5 · 课本 P49–P60 · 预制课本配套",
+      "bytes": 10252,
+      "sha256": "1be04813213e7279b795b7ed9c9148f2a9720ea9a612e19e0975a5c18e77f4d5"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-1-People-of-Achievement-学课讲义.md",
+      "rel": "packs/高中/选择性必修第一册/英语/人教版/learn/2027-01-02-英语-Unit-1-People-of-Achievement-学课讲义.md",
+      "title": "Unit 1 People of Achievement · 新课讲义",
+      "meta": "高中选择性必修第一册 · 英语 · 人教版 · Unit 1 · 课本 P1–P12 · 预制课本配套",
+      "bytes": 11857,
+      "sha256": "f314182749fc0fdc737b33852fbb5728dae84652cdb50dfd919daaa2f5820d1e"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-2-Looking-into-the-Future-学课讲义.md",
+      "rel": "packs/高中/选择性必修第一册/英语/人教版/learn/2027-01-02-英语-Unit-2-Looking-into-the-Future-学课讲义.md",
+      "title": "Unit 2 Looking into the Future · 新课讲义",
+      "meta": "高中选择性必修第一册 · 英语 · 人教版 · Unit 2 · 课本 P13–P24 · 预制课本配套",
+      "bytes": 11599,
+      "sha256": "db4b9d164ac54b10b2e5cf680a871f453cc530ddcb281737519f61fc30d1c0e7"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-3-Fascinating-Parks-学课讲义.md",
+      "rel": "packs/高中/选择性必修第一册/英语/人教版/learn/2027-01-02-英语-Unit-3-Fascinating-Parks-学课讲义.md",
+      "title": "Unit 3 Fascinating Parks · 新课讲义",
+      "meta": "高中选择性必修第一册 · 英语 · 人教版 · Unit 3 · 课本 P25–P36 · 预制课本配套",
+      "bytes": 11466,
+      "sha256": "3e796730ec5b57fa1e37afcdd1e9d034f5b199cca9bd507d97a385b1876d32a2"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-4-Body-Language-学课讲义.md",
+      "rel": "packs/高中/选择性必修第一册/英语/人教版/learn/2027-01-02-英语-Unit-4-Body-Language-学课讲义.md",
+      "title": "Unit 4 Body Language · 新课讲义",
+      "meta": "高中选择性必修第一册 · 英语 · 人教版 · Unit 4 · 课本 P37–P48 · 预制课本配套",
+      "bytes": 11415,
+      "sha256": "9df8c71923d4c882c1def5c7481cfbd0332ade2327c6ec2cfb458088cb98b85d"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-5-Working-the-Land-学课讲义.md",
+      "rel": "packs/高中/选择性必修第一册/英语/人教版/learn/2027-01-02-英语-Unit-5-Working-the-Land-学课讲义.md",
+      "title": "Unit 5 Working the Land · 新课讲义",
+      "meta": "高中选择性必修第一册 · 英语 · 人教版 · Unit 5 · 课本 P49–P60 · 预制课本配套",
+      "bytes": 11569,
+      "sha256": "007112ca181bc3477567e0b2475c4a2b04e88da76396cdc0b291f21adbc8c539"
+    }
+  ]
+}

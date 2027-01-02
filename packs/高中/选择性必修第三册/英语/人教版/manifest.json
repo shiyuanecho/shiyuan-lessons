@@ -1,0 +1,132 @@
+{
+  "id": "高中-选择性必修第三册-英语-人教版",
+  "stage": "高中",
+  "system": "六三",
+  "grade": 11,
+  "volume": "选择性必修第三册",
+  "grade_volume": "选择性必修第三册",
+  "subject": "英语",
+  "edition": "人教版",
+  "units": [
+    "Unit 1",
+    "Unit 2",
+    "Unit 3",
+    "Unit 4",
+    "Unit 5"
+  ],
+  "updated_at": "2027-01-03",
+  "file_count": 10,
+  "total_bytes": 112010,
+  "files": [
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-1-Art-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第三册/英语/人教版/preview/2027-01-02-英语-Unit-1-Art-课前预习卡.md",
+      "title": "Unit 1 Art · 课前预习卡",
+      "meta": "高中选择性必修第三册 · 英语 · 人教版 · Unit 1 · 课本 P1–P12 · 预制课本配套",
+      "bytes": 10749,
+      "sha256": "1fa1366a200dce3736962c9d515d1f5fbbbafa90e9c17db700f951dea1035005"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-2-Healthy-Lifestyle-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第三册/英语/人教版/preview/2027-01-02-英语-Unit-2-Healthy-Lifestyle-课前预习卡.md",
+      "title": "Unit 2 Healthy Lifestyle · 课前预习卡",
+      "meta": "高中选择性必修第三册 · 英语 · 人教版 · Unit 2 · 课本 P13–P24 · 预制课本配套",
+      "bytes": 10113,
+      "sha256": "cb3b273c7724b1948abfccb35c7db125e948fab9be89b434256ab050fcb7eacd"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-3-Environmental-Protection-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第三册/英语/人教版/preview/2027-01-02-英语-Unit-3-Environmental-Protection-课前预习卡.md",
+      "title": "Unit 3 Environmental Protection · 课前预习卡",
+      "meta": "高中选择性必修第三册 · 英语 · 人教版 · Unit 3 · 课本 P25–P36 · 预制课本配套",
+      "bytes": 10881,
+      "sha256": "09b3f661554945e777e8503cdcf2cc5f75c569a15c145bf21ceab4b4f00a94b2"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-4-Adversity-and-Courage-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第三册/英语/人教版/preview/2027-01-02-英语-Unit-4-Adversity-and-Courage-课前预习卡.md",
+      "title": "Unit 4 Adversity and Courage · 课前预习卡",
+      "meta": "高中选择性必修第三册 · 英语 · 人教版 · Unit 4 · 课本 P37–P48 · 预制课本配套",
+      "bytes": 11125,
+      "sha256": "410bb3f8747724faa89bbb2bad048377d4bbb8c6af0a041ec5ec03d290ea7852"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-5-Poems-课前预习卡.md",
+      "rel": "packs/高中/选择性必修第三册/英语/人教版/preview/2027-01-02-英语-Unit-5-Poems-课前预习卡.md",
+      "title": "Unit 5 Poems · 课前预习卡",
+      "meta": "高中选择性必修第三册 · 英语 · 人教版 · Unit 5 · 课本 P49–P60 · 预制课本配套",
+      "bytes": 10617,
+      "sha256": "7767a0c64f0df22332be606aec7ef2b3a8b5097c527a62122f3884b5edf708fb"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-1-Art-学课讲义.md",
+      "rel": "packs/高中/选择性必修第三册/英语/人教版/learn/2027-01-02-英语-Unit-1-Art-学课讲义.md",
+      "title": "Unit 1 Art · 新课讲义",
+      "meta": "高中选择性必修第三册 · 英语 · 人教版 · Unit 1 · 课本 P1–P12 · 预制课本配套",
+      "bytes": 10962,
+      "sha256": "93385ce5f65e97d9fb3811b613e562ef3a1b4c4b29b9a9830046b0d02e60f6c7"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-2-Healthy-Lifestyle-学课讲义.md",
+      "rel": "packs/高中/选择性必修第三册/英语/人教版/learn/2027-01-02-英语-Unit-2-Healthy-Lifestyle-学课讲义.md",
+      "title": "Unit 2 Healthy Lifestyle · 新课讲义",
+      "meta": "高中选择性必修第三册 · 英语 · 人教版 · Unit 2 · 课本 P13–P24 · 预制课本配套",
+      "bytes": 11386,
+      "sha256": "a66098b661d497000d9a00da955cebe882ffc908b0242e3e53d3d7184cfba21f"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-3-Environmental-Protection-学课讲义.md",
+      "rel": "packs/高中/选择性必修第三册/英语/人教版/learn/2027-01-02-英语-Unit-3-Environmental-Protection-学课讲义.md",
+      "title": "Unit 3 Environmental Protection · 新课讲义",
+      "meta": "高中选择性必修第三册 · 英语 · 人教版 · Unit 3 · 课本 P25–P36 · 预制课本配套",
+      "bytes": 12245,
+      "sha256": "8c6c0c0ef571229ed2a94b50606c00a00be2eaff17a51e52f974926be23655ba"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-4-Adversity-and-Courage-学课讲义.md",
+      "rel": "packs/高中/选择性必修第三册/英语/人教版/learn/2027-01-02-英语-Unit-4-Adversity-and-Courage-学课讲义.md",
+      "title": "Unit 4 Adversity and Courage · 新课讲义",
+      "meta": "高中选择性必修第三册 · 英语 · 人教版 · Unit 4 · 课本 P37–P48 · 预制课本配套",
+      "bytes": 12669,
+      "sha256": "baf0f520f4554c9a5c46b5ea957a2810cbb13e93fb597081b5fb63ca7bb2afc7"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-5-Poems-学课讲义.md",
+      "rel": "packs/高中/选择性必修第三册/英语/人教版/learn/2027-01-02-英语-Unit-5-Poems-学课讲义.md",
+      "title": "Unit 5 Poems · 新课讲义",
+      "meta": "高中选择性必修第三册 · 英语 · 人教版 · Unit 5 · 课本 P49–P60 · 预制课本配套",
+      "bytes": 11263,
+      "sha256": "1e04ca50b0b91bb96faba7ba15b98baba45fb3f6ac2443c66cc6595ae948b110"
+    }
+  ]
+}

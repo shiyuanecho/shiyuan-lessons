@@ -1,0 +1,132 @@
+{
+  "id": "高中-必修第三册-英语-人教版",
+  "stage": "高中",
+  "system": "六三",
+  "grade": 10,
+  "volume": "必修第三册",
+  "grade_volume": "必修第三册",
+  "subject": "英语",
+  "edition": "人教版",
+  "units": [
+    "Unit 1",
+    "Unit 2",
+    "Unit 3",
+    "Unit 4",
+    "Unit 5"
+  ],
+  "updated_at": "2027-01-03",
+  "file_count": 10,
+  "total_bytes": 111338,
+  "files": [
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-1-Festivals-and-Celebrations-课前预习卡.md",
+      "rel": "packs/高中/必修第三册/英语/人教版/preview/2027-01-02-英语-Unit-1-Festivals-and-Celebrations-课前预习卡.md",
+      "title": "Unit 1 Festivals and Celebrations · 课前预习卡",
+      "meta": "高中必修第三册 · 英语 · 人教版 · Unit 1 · 课本 P1–P12 · 预制课本配套",
+      "bytes": 10018,
+      "sha256": "22e76ef9379461c2b9c15a886e02a883167ff2fab126ef0677e091a05e3d46d4"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-2-Morals-and-Virtues-课前预习卡.md",
+      "rel": "packs/高中/必修第三册/英语/人教版/preview/2027-01-02-英语-Unit-2-Morals-and-Virtues-课前预习卡.md",
+      "title": "Unit 2 Morals and Virtues · 课前预习卡",
+      "meta": "高中必修第三册 · 英语 · 人教版 · Unit 2 · 课本 P13–P24 · 预制课本配套",
+      "bytes": 10563,
+      "sha256": "630bc4a9c98f5e1353d47a6f740d32a17f51454093d35b6ba3688eecb4185a96"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-3-Diverse-Cultures-课前预习卡.md",
+      "rel": "packs/高中/必修第三册/英语/人教版/preview/2027-01-02-英语-Unit-3-Diverse-Cultures-课前预习卡.md",
+      "title": "Unit 3 Diverse Cultures · 课前预习卡",
+      "meta": "高中必修第三册 · 英语 · 人教版 · Unit 3 · 课本 P25–P36 · 预制课本配套",
+      "bytes": 10429,
+      "sha256": "af8d524d467ccc48f3b6e35d79f89feef772c8dcb8e008109d039aea83a34041"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-4-Space-Exploration-课前预习卡.md",
+      "rel": "packs/高中/必修第三册/英语/人教版/preview/2027-01-02-英语-Unit-4-Space-Exploration-课前预习卡.md",
+      "title": "Unit 4 Space Exploration · 课前预习卡",
+      "meta": "高中必修第三册 · 英语 · 人教版 · Unit 4 · 课本 P37–P48 · 预制课本配套",
+      "bytes": 9726,
+      "sha256": "bdb23ae0f7e709affb9bea7b8a09a3df0c1959464698380150b46434ee014ee2"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-5-The-Value-of-Money-课前预习卡.md",
+      "rel": "packs/高中/必修第三册/英语/人教版/preview/2027-01-02-英语-Unit-5-The-Value-of-Money-课前预习卡.md",
+      "title": "Unit 5 The Value of Money · 课前预习卡",
+      "meta": "高中必修第三册 · 英语 · 人教版 · Unit 5 · 课本 P49–P60 · 预制课本配套",
+      "bytes": 10403,
+      "sha256": "ca877d9e317c6c69509219286c09065e46a97cfc9eaa77f5b195276c619a41ea"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-1-Festivals-and-Celebrations-学课讲义.md",
+      "rel": "packs/高中/必修第三册/英语/人教版/learn/2027-01-02-英语-Unit-1-Festivals-and-Celebrations-学课讲义.md",
+      "title": "Unit 1 Festivals and Celebrations · 新课讲义",
+      "meta": "高中必修第三册 · 英语 · 人教版 · Unit 1 · 课本 P1–P12 · 预制课本配套",
+      "bytes": 11981,
+      "sha256": "9319382885929f7065a6af88d2c318b6be5bd5f9b7882bc9c984399bd7c298e4"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-2-Morals-and-Virtues-学课讲义.md",
+      "rel": "packs/高中/必修第三册/英语/人教版/learn/2027-01-02-英语-Unit-2-Morals-and-Virtues-学课讲义.md",
+      "title": "Unit 2 Morals and Virtues · 新课讲义",
+      "meta": "高中必修第三册 · 英语 · 人教版 · Unit 2 · 课本 P13–P24 · 预制课本配套",
+      "bytes": 12139,
+      "sha256": "6a31ae0ee45590624656b622d0ee4b6fac69f7ba2ed17f77ed1078f5be36c273"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-3-Diverse-Cultures-学课讲义.md",
+      "rel": "packs/高中/必修第三册/英语/人教版/learn/2027-01-02-英语-Unit-3-Diverse-Cultures-学课讲义.md",
+      "title": "Unit 3 Diverse Cultures · 新课讲义",
+      "meta": "高中必修第三册 · 英语 · 人教版 · Unit 3 · 课本 P25–P36 · 预制课本配套",
+      "bytes": 12535,
+      "sha256": "ba47817f61598a93352de2b96331f25c2ebcd04be0ec5cb02c14637e7733dba2"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-4-Space-Exploration-学课讲义.md",
+      "rel": "packs/高中/必修第三册/英语/人教版/learn/2027-01-02-英语-Unit-4-Space-Exploration-学课讲义.md",
+      "title": "Unit 4 Space Exploration · 新课讲义",
+      "meta": "高中必修第三册 · 英语 · 人教版 · Unit 4 · 课本 P37–P48 · 预制课本配套",
+      "bytes": 12123,
+      "sha256": "c7f952026c407f2a36c96db1192125d2ae785765e378b91832a2fbc84c00fa34"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-5-The-Value-of-Money-学课讲义.md",
+      "rel": "packs/高中/必修第三册/英语/人教版/learn/2027-01-02-英语-Unit-5-The-Value-of-Money-学课讲义.md",
+      "title": "Unit 5 The Value of Money · 新课讲义",
+      "meta": "高中必修第三册 · 英语 · 人教版 · Unit 5 · 课本 P49–P60 · 预制课本配套",
+      "bytes": 11421,
+      "sha256": "44a8d5dbcde60f9e8dbe2945b8912f07c7369649f9bc4e03ff86d34313411009"
+    }
+  ]
+}

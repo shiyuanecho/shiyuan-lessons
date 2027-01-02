@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-02",
+  "updated_at": "2027-01-03",
   "scope": "小学/初中/高中 全版本 语文、数学、英语",
   "total_books": 591,
-  "done_books": 59,
+  "done_books": 66,
   "tier_stats": {
     "1": {
       "total": 101,
-      "done": 59
+      "done": 66
     },
     "2": {
       "total": 262,
@@ -1161,10 +1161,10 @@
       "subject": "英语",
       "edition": "人教版",
       "source_path": "高中/英语/人教版-人民教育出版社/普通高中教科书·英语必修 第一册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-必修第一册-英语-人教版",
+      "lessons": 6,
+      "files": 12
     },
     {
       "tier": 1,
@@ -1189,10 +1189,10 @@
       "subject": "英语",
       "edition": "人教版",
       "source_path": "高中/英语/人教版-人民教育出版社/普通高中教科书·英语必修 第三册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-必修第三册-英语-人教版",
+      "lessons": 5,
+      "files": 10
     },
     {
       "tier": 1,
@@ -1231,10 +1231,10 @@
       "subject": "英语",
       "edition": "人教版",
       "source_path": "高中/英语/人教版-人民教育出版社/普通高中教科书·英语必修 第二册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-必修第二册-英语-人教版",
+      "lessons": 5,
+      "files": 10
     },
     {
       "tier": 1,
@@ -1329,10 +1329,10 @@
       "subject": "英语",
       "edition": "人教版",
       "source_path": "高中/英语/人教版-人民教育出版社/普通高中教科书·英语选择性必修 第一册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-选择性必修第一册-英语-人教版",
+      "lessons": 5,
+      "files": 10
     },
     {
       "tier": 1,
@@ -1371,10 +1371,10 @@
       "subject": "英语",
       "edition": "人教版",
       "source_path": "高中/英语/人教版-人民教育出版社/普通高中教科书·英语选择性必修 第三册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-选择性必修第三册-英语-人教版",
+      "lessons": 5,
+      "files": 10
     },
     {
       "tier": 1,
@@ -1413,10 +1413,10 @@
       "subject": "英语",
       "edition": "人教版",
       "source_path": "高中/英语/人教版-人民教育出版社/普通高中教科书·英语选择性必修 第二册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-选择性必修第二册-英语-人教版",
+      "lessons": 5,
+      "files": 10
     },
     {
       "tier": 1,
@@ -1427,10 +1427,10 @@
       "subject": "英语",
       "edition": "人教版",
       "source_path": "高中/英语/人教版-人民教育出版社/普通高中教科书·英语选择性必修 第四册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-选择性必修第四册-英语-人教版",
+      "lessons": 5,
+      "files": 10
     },
     {
       "tier": 2,
