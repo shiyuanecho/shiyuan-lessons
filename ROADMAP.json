@@ -2,11 +2,11 @@
   "updated_at": "2027-01-03",
   "scope": "小学/初中/高中 全版本 语文、数学、英语",
   "total_books": 591,
-  "done_books": 66,
+  "done_books": 73,
   "tier_stats": {
     "1": {
       "total": 101,
-      "done": 66
+      "done": 73
     },
     "2": {
       "total": 262,
@@ -1147,10 +1147,10 @@
       "subject": "数学",
       "edition": "人教版（B版）",
       "source_path": "高中/数学/人教版（B版）（主编：高存明）-人民教育出版社/普通高中教科书·数学（B版）必修 第一册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-必修第一册-数学-人教版（B版）",
+      "lessons": 3,
+      "files": 6
     },
     {
       "tier": 1,
@@ -1175,10 +1175,10 @@
       "subject": "数学",
       "edition": "人教版（B版）",
       "source_path": "高中/数学/人教版（B版）（主编：高存明）-人民教育出版社/普通高中教科书·数学（B版）必修 第三册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-必修第三册-数学-人教版（B版）",
+      "lessons": 3,
+      "files": 6
     },
     {
       "tier": 1,
@@ -1217,10 +1217,10 @@
       "subject": "数学",
       "edition": "人教版（B版）",
       "source_path": "高中/数学/人教版（B版）（主编：高存明）-人民教育出版社/普通高中教科书·数学（B版）必修 第二册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-必修第二册-数学-人教版（B版）",
+      "lessons": 3,
+      "files": 6
     },
     {
       "tier": 1,
@@ -1245,10 +1245,10 @@
       "subject": "数学",
       "edition": "人教版（B版）",
       "source_path": "高中/数学/人教版（B版）（主编：高存明）-人民教育出版社/普通高中教科书·数学（B版）必修 第四册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-必修第四册-数学-人教版（B版）",
+      "lessons": 4,
+      "files": 8
     },
     {
       "tier": 1,
@@ -1315,10 +1315,10 @@
       "subject": "数学",
       "edition": "人教版（B版）",
       "source_path": "高中/数学/人教版（B版）（主编：高存明）-人民教育出版社/普通高中教科书·数学（B版）选择性必修 第一册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-选择性必修第一册-数学-人教版（B版）",
+      "lessons": 3,
+      "files": 6
     },
     {
       "tier": 1,
@@ -1357,10 +1357,10 @@
       "subject": "数学",
       "edition": "人教版（B版）",
       "source_path": "高中/数学/人教版（B版）（主编：高存明）-人民教育出版社/普通高中教科书·数学（B版）选择性必修 第三册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-选择性必修第三册-数学-人教版（B版）",
+      "lessons": 3,
+      "files": 6
     },
     {
       "tier": 1,
@@ -1399,10 +1399,10 @@
       "subject": "数学",
       "edition": "人教版（B版）",
       "source_path": "高中/数学/人教版（B版）（主编：高存明）-人民教育出版社/普通高中教科书·数学（B版）选择性必修 第二册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-选择性必修第二册-数学-人教版（B版）",
+      "lessons": 3,
+      "files": 6
     },
     {
       "tier": 1,

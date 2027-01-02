@@ -1,9 +1,9 @@
 {
   "repo": "shiyuanecho/shiyuan-lessons",
   "updated_at": "2027-01-03",
-  "pack_count": 66,
-  "total_files": 1928,
-  "total_bytes": 14170344,
+  "pack_count": 73,
+  "total_files": 1972,
+  "total_bytes": 14602321,
   "packs": [
     {
       "id": "初中-七年级上册-数学-人教版",
@@ -1194,6 +1194,22 @@
       "learn_count": 6
     },
     {
+      "id": "高中-必修第一册-数学-人教版（B版）",
+      "stage": "高中",
+      "system": "六三",
+      "grade": 10,
+      "volume": "必修第一册",
+      "grade_volume": "必修第一册",
+      "subject": "数学",
+      "edition": "人教版（B版）",
+      "units": [],
+      "manifest": "packs/高中/必修第一册/数学/人教版（B版）/manifest.json",
+      "file_count": 6,
+      "total_bytes": 60379,
+      "preview_count": 3,
+      "learn_count": 3
+    },
+    {
       "id": "高中-必修第一册-英语-人教版",
       "stage": "高中",
       "system": "六三",
@@ -1214,6 +1230,22 @@
       "total_bytes": 120809,
       "preview_count": 6,
       "learn_count": 6
+    },
+    {
+      "id": "高中-必修第三册-数学-人教版（B版）",
+      "stage": "高中",
+      "system": "六三",
+      "grade": 10,
+      "volume": "必修第三册",
+      "grade_volume": "必修第三册",
+      "subject": "数学",
+      "edition": "人教版（B版）",
+      "units": [],
+      "manifest": "packs/高中/必修第三册/数学/人教版（B版）/manifest.json",
+      "file_count": 6,
+      "total_bytes": 53114,
+      "preview_count": 3,
+      "learn_count": 3
     },
     {
       "id": "高中-必修第三册-英语-人教版",
@@ -1254,6 +1286,22 @@
       "learn_count": 5
     },
     {
+      "id": "高中-必修第二册-数学-人教版（B版）",
+      "stage": "高中",
+      "system": "六三",
+      "grade": 10,
+      "volume": "必修第二册",
+      "grade_volume": "必修第二册",
+      "subject": "数学",
+      "edition": "人教版（B版）",
+      "units": [],
+      "manifest": "packs/高中/必修第二册/数学/人教版（B版）/manifest.json",
+      "file_count": 6,
+      "total_bytes": 59102,
+      "preview_count": 3,
+      "learn_count": 3
+    },
+    {
       "id": "高中-必修第二册-英语-人教版",
       "stage": "高中",
       "system": "六三",
@@ -1274,6 +1322,22 @@
       "total_bytes": 107874,
       "preview_count": 5,
       "learn_count": 5
+    },
+    {
+      "id": "高中-必修第四册-数学-人教版（B版）",
+      "stage": "高中",
+      "system": "六三",
+      "grade": 10,
+      "volume": "必修第四册",
+      "grade_volume": "必修第四册",
+      "subject": "数学",
+      "edition": "人教版（B版）",
+      "units": [],
+      "manifest": "packs/高中/必修第四册/数学/人教版（B版）/manifest.json",
+      "file_count": 8,
+      "total_bytes": 74967,
+      "preview_count": 4,
+      "learn_count": 4
     },
     {
       "id": "高中-选择性必修上册-语文-统编版",
@@ -1355,6 +1419,22 @@
       "learn_count": 4
     },
     {
+      "id": "高中-选择性必修第一册-数学-人教版（B版）",
+      "stage": "高中",
+      "system": "六三",
+      "grade": 11,
+      "volume": "选择性必修第一册",
+      "grade_volume": "选择性必修第一册",
+      "subject": "数学",
+      "edition": "人教版（B版）",
+      "units": [],
+      "manifest": "packs/高中/选择性必修第一册/数学/人教版（B版）/manifest.json",
+      "file_count": 6,
+      "total_bytes": 64101,
+      "preview_count": 3,
+      "learn_count": 3
+    },
+    {
       "id": "高中-选择性必修第一册-英语-人教版",
       "stage": "高中",
       "system": "六三",
@@ -1393,6 +1473,22 @@
       "learn_count": 4
     },
     {
+      "id": "高中-选择性必修第三册-数学-人教版（B版）",
+      "stage": "高中",
+      "system": "六三",
+      "grade": 11,
+      "volume": "选择性必修第三册",
+      "grade_volume": "选择性必修第三册",
+      "subject": "数学",
+      "edition": "人教版（B版）",
+      "units": [],
+      "manifest": "packs/高中/选择性必修第三册/数学/人教版（B版）/manifest.json",
+      "file_count": 6,
+      "total_bytes": 56835,
+      "preview_count": 3,
+      "learn_count": 3
+    },
+    {
       "id": "高中-选择性必修第三册-英语-人教版",
       "stage": "高中",
       "system": "六三",
@@ -1429,6 +1525,22 @@
       "total_bytes": 68094,
       "preview_count": 4,
       "learn_count": 4
+    },
+    {
+      "id": "高中-选择性必修第二册-数学-人教版（B版）",
+      "stage": "高中",
+      "system": "六三",
+      "grade": 11,
+      "volume": "选择性必修第二册",
+      "grade_volume": "选择性必修第二册",
+      "subject": "数学",
+      "edition": "人教版（B版）",
+      "units": [],
+      "manifest": "packs/高中/选择性必修第二册/数学/人教版（B版）/manifest.json",
+      "file_count": 6,
+      "total_bytes": 63479,
+      "preview_count": 3,
+      "learn_count": 3
     },
     {
       "id": "高中-选择性必修第二册-英语-人教版",
