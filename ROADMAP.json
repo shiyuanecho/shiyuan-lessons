@@ -2,11 +2,11 @@
   "updated_at": "2027-01-02",
   "scope": "小学/初中/高中 全版本 语文、数学、英语",
   "total_books": 591,
-  "done_books": 49,
+  "done_books": 54,
   "tier_stats": {
     "1": {
       "total": 101,
-      "done": 49
+      "done": 54
     },
     "2": {
       "total": 262,
@@ -1105,10 +1105,10 @@
       "subject": "语文",
       "edition": "统编版",
       "source_path": "高中/语文/统编版-人民教育出版社/普通高中教科书·语文必修 上册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-必修上册-语文-统编版",
+      "lessons": 7,
+      "files": 14
     },
     {
       "tier": 1,
@@ -1119,10 +1119,10 @@
       "subject": "语文",
       "edition": "统编版",
       "source_path": "高中/语文/统编版-人民教育出版社/普通高中教科书·语文必修 下册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-必修下册-语文-统编版",
+      "lessons": 7,
+      "files": 14
     },
     {
       "tier": 1,
@@ -1259,10 +1259,10 @@
       "subject": "语文",
       "edition": "统编版",
       "source_path": "高中/语文/统编版-人民教育出版社/普通高中教科书·语文选择性必修 上册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-选择性必修上册-语文-统编版",
+      "lessons": 4,
+      "files": 8
     },
     {
       "tier": 1,
@@ -1273,10 +1273,10 @@
       "subject": "语文",
       "edition": "统编版",
       "source_path": "高中/语文/统编版-人民教育出版社/普通高中教科书·语文选择性必修 下册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-选择性必修下册-语文-统编版",
+      "lessons": 4,
+      "files": 8
     },
     {
       "tier": 1,
@@ -1287,10 +1287,10 @@
       "subject": "语文",
       "edition": "统编版",
       "source_path": "高中/语文/统编版-人民教育出版社/普通高中教科书·语文选择性必修 中册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "高中-选择性必修中册-语文-统编版",
+      "lessons": 4,
+      "files": 8
     },
     {
       "tier": 1,
