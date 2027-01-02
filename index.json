@@ -1,9 +1,9 @@
 {
   "repo": "shiyuanecho/shiyuan-lessons",
   "updated_at": "2027-01-02",
-  "pack_count": 15,
-  "total_files": 990,
-  "total_bytes": 6606512,
+  "pack_count": 18,
+  "total_files": 1126,
+  "total_bytes": 7611133,
   "packs": [
     {
       "id": "小学-三年级上册-数学-人教版",
@@ -212,6 +212,77 @@
       "total_bytes": 518503,
       "preview_count": 34,
       "learn_count": 34
+    },
+    {
+      "id": "小学-五年级下册-数学-人教版",
+      "stage": "小学",
+      "grade": 5,
+      "volume": "下册",
+      "grade_volume": "五年级下册",
+      "subject": "数学",
+      "edition": "人教版",
+      "units": [
+        "第二单元",
+        "第三单元",
+        "第六单元",
+        "第四单元",
+        "第七单元",
+        "第九单元",
+        "第八单元",
+        "第五单元",
+        "第一单元"
+      ],
+      "manifest": "packs/小学/五年级下册/数学/人教版/manifest.json",
+      "file_count": 48,
+      "total_bytes": 310804,
+      "preview_count": 24,
+      "learn_count": 24
+    },
+    {
+      "id": "小学-五年级下册-英语-人教版PEP三年级起点",
+      "stage": "小学",
+      "grade": 5,
+      "volume": "下册",
+      "grade_volume": "五年级下册",
+      "subject": "英语",
+      "edition": "人教版PEP三年级起点",
+      "units": [
+        "Unit 1 My day",
+        "Unit 2 My favourite season",
+        "Unit 3 My school calendar",
+        "Unit 4 When is the art show?",
+        "Unit 5 Whose dog is it?",
+        "Unit 6 Work quietly!"
+      ],
+      "manifest": "packs/小学/五年级下册/英语/人教版PEP三年级起点/manifest.json",
+      "file_count": 36,
+      "total_bytes": 262931,
+      "preview_count": 18,
+      "learn_count": 18
+    },
+    {
+      "id": "小学-五年级下册-语文-统编版",
+      "stage": "小学",
+      "grade": 5,
+      "volume": "下册",
+      "grade_volume": "五年级下册",
+      "subject": "语文",
+      "edition": "统编版",
+      "units": [
+        "第四单元",
+        "第六单元",
+        "第五单元",
+        "第七单元",
+        "第八单元",
+        "第一单元",
+        "第二单元",
+        "第三单元"
+      ],
+      "manifest": "packs/小学/五年级下册/语文/统编版/manifest.json",
+      "file_count": 52,
+      "total_bytes": 430886,
+      "preview_count": 26,
+      "learn_count": 26
     },
     {
       "id": "小学-四年级上册-数学-人教版",
