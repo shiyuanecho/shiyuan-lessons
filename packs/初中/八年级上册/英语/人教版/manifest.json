@@ -1,0 +1,109 @@
+{
+  "id": "初中-八年级上册-英语-人教版",
+  "stage": "初中",
+  "system": "六三",
+  "grade": 8,
+  "volume": "上册",
+  "grade_volume": "八年级上册",
+  "subject": "英语",
+  "edition": "人教版",
+  "units": [
+    "Unit 1–2",
+    "Unit 3–4",
+    "Unit 5–6",
+    "Unit 7–8"
+  ],
+  "updated_at": "2027-01-02",
+  "file_count": 8,
+  "total_bytes": 66232,
+  "files": [
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-1-Happy-Holiday-&-Unit-2-Home-Sweet-Home-课前预习卡.md",
+      "rel": "packs/初中/八年级上册/英语/人教版/preview/2027-01-02-英语-Unit-1-Happy-Holiday-&-Unit-2-Home-Sweet-Home-课前预习卡.md",
+      "title": "Unit 1 Happy Holiday & Unit 2 Home Sweet Home · 课前预习卡",
+      "meta": "八年级上册 · 英语 · 人教版 · Unit 1–2 · 课本 P1–P20 · 预制课本配套",
+      "bytes": 7320,
+      "sha256": "9fc71f32accbbf3789eb682294d5d88ccfc5bfb00a6cf6505f1afc7a54ecb32e"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-3-Same-or-Different-&-Unit-4-Amazing-Plants-and-Animals-课前预习卡.md",
+      "rel": "packs/初中/八年级上册/英语/人教版/preview/2027-01-02-英语-Unit-3-Same-or-Different-&-Unit-4-Amazing-Plants-and-Animals-课前预习卡.md",
+      "title": "Unit 3 Same or Different? & Unit 4 Amazing Plants and Animals · 课前预习卡",
+      "meta": "八年级上册 · 英语 · 人教版 · Unit 3–4 · 课本 P21–P40 · 预制课本配套",
+      "bytes": 7185,
+      "sha256": "fcceeacd976b8af0f4b75a287adab0367df14236595dcf7cc093c7bd7b951ce1"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-5-What-a-Delicious-Meal-&-Unit-6-Plan-for-Yourself-课前预习卡.md",
+      "rel": "packs/初中/八年级上册/英语/人教版/preview/2027-01-02-英语-Unit-5-What-a-Delicious-Meal-&-Unit-6-Plan-for-Yourself-课前预习卡.md",
+      "title": "Unit 5 What a Delicious Meal! & Unit 6 Plan for Yourself · 课前预习卡",
+      "meta": "八年级上册 · 英语 · 人教版 · Unit 5–6 · 课本 P41–P60 · 预制课本配套",
+      "bytes": 7904,
+      "sha256": "7284bd629904cb67b5457f7c271730d38e465b3136f6de2ba9fcb217e55e2168"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-7-When-Tomorrow-Comes-&-Unit-8-Let's-Communicate-课前预习卡.md",
+      "rel": "packs/初中/八年级上册/英语/人教版/preview/2027-01-02-英语-Unit-7-When-Tomorrow-Comes-&-Unit-8-Let's-Communicate-课前预习卡.md",
+      "title": "Unit 7 When Tomorrow Comes & Unit 8 Let's Communicate! · 课前预习卡",
+      "meta": "八年级上册 · 英语 · 人教版 · Unit 7–8 · 课本 P61–P80 · 预制课本配套",
+      "bytes": 7757,
+      "sha256": "4dc62ba267eb1ea9ded1bc1cdbcaa21781aec60605ef151697d5748930f78ff3"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-1-Happy-Holiday-&-Unit-2-Home-Sweet-Home-学课讲义.md",
+      "rel": "packs/初中/八年级上册/英语/人教版/learn/2027-01-02-英语-Unit-1-Happy-Holiday-&-Unit-2-Home-Sweet-Home-学课讲义.md",
+      "title": "Unit 1 Happy Holiday & Unit 2 Home Sweet Home · 新课讲义",
+      "meta": "八年级上册 · 英语 · 人教版 · Unit 1–2 · 课本 P1–P20 · 预制课本配套",
+      "bytes": 8771,
+      "sha256": "ec722d69c626d0514bf08fd57013b2b0578b4e4a6bc525e30c3582706e9992b5"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-3-Same-or-Different-&-Unit-4-Amazing-Plants-and-Animals-学课讲义.md",
+      "rel": "packs/初中/八年级上册/英语/人教版/learn/2027-01-02-英语-Unit-3-Same-or-Different-&-Unit-4-Amazing-Plants-and-Animals-学课讲义.md",
+      "title": "Unit 3 Same or Different? & Unit 4 Amazing Plants and Animals · 新课讲义",
+      "meta": "八年级上册 · 英语 · 人教版 · Unit 3–4 · 课本 P21–P40 · 预制课本配套",
+      "bytes": 8862,
+      "sha256": "3addffeb6bd8148be7b1dbffd7d51d93cc2f0c1209f2aa9eb4d732a460bf9389"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-5-What-a-Delicious-Meal-&-Unit-6-Plan-for-Yourself-学课讲义.md",
+      "rel": "packs/初中/八年级上册/英语/人教版/learn/2027-01-02-英语-Unit-5-What-a-Delicious-Meal-&-Unit-6-Plan-for-Yourself-学课讲义.md",
+      "title": "Unit 5 What a Delicious Meal! & Unit 6 Plan for Yourself · 新课讲义",
+      "meta": "八年级上册 · 英语 · 人教版 · Unit 5–6 · 课本 P41–P60 · 预制课本配套",
+      "bytes": 8966,
+      "sha256": "68221cd50b25eecb38ea0ed21c0836396abda5476ff63e198a2a4f99c5a07781"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-7-When-Tomorrow-Comes-&-Unit-8-Let's-Communicate-学课讲义.md",
+      "rel": "packs/初中/八年级上册/英语/人教版/learn/2027-01-02-英语-Unit-7-When-Tomorrow-Comes-&-Unit-8-Let's-Communicate-学课讲义.md",
+      "title": "Unit 7 When Tomorrow Comes & Unit 8 Let's Communicate! · 新课讲义",
+      "meta": "八年级上册 · 英语 · 人教版 · Unit 7–8 · 课本 P61–P80 · 预制课本配套",
+      "bytes": 9467,
+      "sha256": "7dc8fb5f3b7c112010872d3ff0461228cedb670a241ea35a2860b4c0a9482dce"
+    }
+  ]
+}

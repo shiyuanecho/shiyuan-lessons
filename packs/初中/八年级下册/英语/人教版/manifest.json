@@ -1,0 +1,109 @@
+{
+  "id": "初中-八年级下册-英语-人教版",
+  "stage": "初中",
+  "system": "六三",
+  "grade": 8,
+  "volume": "下册",
+  "grade_volume": "八年级下册",
+  "subject": "英语",
+  "edition": "人教版",
+  "units": [
+    "Unit 1–2",
+    "Unit 3–4",
+    "Unit 5–6",
+    "Unit 7–8"
+  ],
+  "updated_at": "2027-01-02",
+  "file_count": 8,
+  "total_bytes": 77475,
+  "files": [
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-1-Time-to-Relax-&-Unit-2-Stay-Healthy-课前预习卡.md",
+      "rel": "packs/初中/八年级下册/英语/人教版/preview/2027-01-02-英语-Unit-1-Time-to-Relax-&-Unit-2-Stay-Healthy-课前预习卡.md",
+      "title": "Unit 1 Time to Relax & Unit 2 Stay Healthy · 课前预习卡",
+      "meta": "八年级下册 · 英语 · 人教版 · Unit 1–2 · 课本 P1–P20 · 预制课本配套",
+      "bytes": 7978,
+      "sha256": "caf4bcdd9e63f78fd09923dd9451bcb89acc5a5a9f72b6851564c514068c18e8"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-3-Growing-Up-&-Unit-4-The-Wonders-of-Nature-课前预习卡.md",
+      "rel": "packs/初中/八年级下册/英语/人教版/preview/2027-01-02-英语-Unit-3-Growing-Up-&-Unit-4-The-Wonders-of-Nature-课前预习卡.md",
+      "title": "Unit 3 Growing Up & Unit 4 The Wonders of Nature · 课前预习卡",
+      "meta": "八年级下册 · 英语 · 人教版 · Unit 3–4 · 课本 P21–P40 · 预制课本配套",
+      "bytes": 8320,
+      "sha256": "7b9002b3f3d742a1fd73565804fc1a029f596d0fceee2cda23c5b37d83d09e55"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-5-Nature's-Temper-&-Unit-6-Crossing-Cultures-课前预习卡.md",
+      "rel": "packs/初中/八年级下册/英语/人教版/preview/2027-01-02-英语-Unit-5-Nature's-Temper-&-Unit-6-Crossing-Cultures-课前预习卡.md",
+      "title": "Unit 5 Nature's Temper & Unit 6 Crossing Cultures · 课前预习卡",
+      "meta": "八年级下册 · 英语 · 人教版 · Unit 5–6 · 课本 P41–P60 · 预制课本配套",
+      "bytes": 8887,
+      "sha256": "a17f45d57fb5662ea02a39f3dc6099d28cdcf30f115e1eb7657a56ecf0be3b2c"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-7-A-Good-Read-&-Unit-8-Making-a-Difference-课前预习卡.md",
+      "rel": "packs/初中/八年级下册/英语/人教版/preview/2027-01-02-英语-Unit-7-A-Good-Read-&-Unit-8-Making-a-Difference-课前预习卡.md",
+      "title": "Unit 7 A Good Read & Unit 8 Making a Difference · 课前预习卡",
+      "meta": "八年级下册 · 英语 · 人教版 · Unit 7–8 · 课本 P61–P80 · 预制课本配套",
+      "bytes": 8635,
+      "sha256": "309dce836b13ab5692da28f87464195f4b0a11f9fe6b4ae820424c7d7a716610"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-1-Time-to-Relax-&-Unit-2-Stay-Healthy-学课讲义.md",
+      "rel": "packs/初中/八年级下册/英语/人教版/learn/2027-01-02-英语-Unit-1-Time-to-Relax-&-Unit-2-Stay-Healthy-学课讲义.md",
+      "title": "Unit 1 Time to Relax & Unit 2 Stay Healthy · 新课讲义",
+      "meta": "八年级下册 · 英语 · 人教版 · Unit 1–2 · 课本 P1–P20 · 预制课本配套",
+      "bytes": 10264,
+      "sha256": "d71d80f014c3fa4c0ddd4238586d4be11fa07415a01c742f748a0ef6e907bff0"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-3-Growing-Up-&-Unit-4-The-Wonders-of-Nature-学课讲义.md",
+      "rel": "packs/初中/八年级下册/英语/人教版/learn/2027-01-02-英语-Unit-3-Growing-Up-&-Unit-4-The-Wonders-of-Nature-学课讲义.md",
+      "title": "Unit 3 Growing Up & Unit 4 The Wonders of Nature · 新课讲义",
+      "meta": "八年级下册 · 英语 · 人教版 · Unit 3–4 · 课本 P21–P40 · 预制课本配套",
+      "bytes": 10472,
+      "sha256": "c98f6f2aea17f8f8ebf0555703d4bac0cddb44a71fdd2470ba422f2f1ef9b5f9"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-5-Nature's-Temper-&-Unit-6-Crossing-Cultures-学课讲义.md",
+      "rel": "packs/初中/八年级下册/英语/人教版/learn/2027-01-02-英语-Unit-5-Nature's-Temper-&-Unit-6-Crossing-Cultures-学课讲义.md",
+      "title": "Unit 5 Nature's Temper & Unit 6 Crossing Cultures · 新课讲义",
+      "meta": "八年级下册 · 英语 · 人教版 · Unit 5–6 · 课本 P41–P60 · 预制课本配套",
+      "bytes": 11168,
+      "sha256": "b25fcda0cdd4da45f23c568c88464b1bb3f2b5538ec36875e9dd17b03c965c6d"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-7-A-Good-Read-&-Unit-8-Making-a-Difference-学课讲义.md",
+      "rel": "packs/初中/八年级下册/英语/人教版/learn/2027-01-02-英语-Unit-7-A-Good-Read-&-Unit-8-Making-a-Difference-学课讲义.md",
+      "title": "Unit 7 A Good Read & Unit 8 Making a Difference · 新课讲义",
+      "meta": "八年级下册 · 英语 · 人教版 · Unit 7–8 · 课本 P61–P80 · 预制课本配套",
+      "bytes": 11751,
+      "sha256": "f96dd74ef09d407c63351f1a3a9820aa4157b97832a571912f432c53df0f66c0"
+    }
+  ]
+}

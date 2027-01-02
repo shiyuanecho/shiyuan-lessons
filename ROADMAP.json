@@ -2,11 +2,11 @@
   "updated_at": "2027-01-02",
   "scope": "小学/初中/高中 全版本 语文、数学、英语",
   "total_books": 591,
-  "done_books": 38,
+  "done_books": 44,
   "tier_stats": {
     "1": {
       "total": 101,
-      "done": 38
+      "done": 44
     },
     "2": {
       "total": 262,
@@ -895,10 +895,10 @@
       "subject": "语文",
       "edition": "统编版",
       "source_path": "初中/语文/统编版-人民教育出版社/八年级/义务教育教科书·语文八年级上册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "初中-八年级上册-语文-统编版",
+      "lessons": 8,
+      "files": 16
     },
     {
       "tier": 1,
@@ -909,10 +909,10 @@
       "subject": "数学",
       "edition": "人教版",
       "source_path": "初中/数学/人教版-人民教育出版社/八年级/义务教育教科书·数学八年级上册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "初中-八年级上册-数学-人教版",
+      "lessons": 10,
+      "files": 20
     },
     {
       "tier": 1,
@@ -937,10 +937,10 @@
       "subject": "英语",
       "edition": "人教版",
       "source_path": "初中/英语/人教版-人民教育出版社/八年级/义务教育教科书·英语八年级上册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "初中-八年级上册-英语-人教版",
+      "lessons": 4,
+      "files": 8
     },
     {
       "tier": 1,
@@ -951,10 +951,10 @@
       "subject": "语文",
       "edition": "统编版",
       "source_path": "初中/语文/统编版-人民教育出版社/八年级/义务教育教科书·语文八年级下册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "初中-八年级下册-语文-统编版",
+      "lessons": 6,
+      "files": 12
     },
     {
       "tier": 1,
@@ -965,10 +965,10 @@
       "subject": "数学",
       "edition": "人教版",
       "source_path": "初中/数学/人教版-人民教育出版社/八年级/义务教育教科书·数学八年级下册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "初中-八年级下册-数学-人教版",
+      "lessons": 8,
+      "files": 16
     },
     {
       "tier": 1,
@@ -993,10 +993,10 @@
       "subject": "英语",
       "edition": "人教版",
       "source_path": "初中/英语/人教版-人民教育出版社/八年级/义务教育教科书·英语八年级下册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "初中-八年级下册-英语-人教版",
+      "lessons": 4,
+      "files": 8
     },
     {
       "tier": 1,
