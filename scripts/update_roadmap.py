@@ -54,6 +54,7 @@ def main():
         pack_index.append({
             "id": p.get("id", ""),
             "stage": p.get("stage", ""),
+            "system": p.get("system") or "六三",
             "grade": p.get("grade", 0),
             "volume": p.get("volume", ""),
             "subject": p.get("subject", ""),
@@ -65,13 +66,14 @@ def main():
 
     def match_pack(b):
         st = b.get("st") or b.get("stage") or ""
+        sy = b.get("sy") or b.get("system") or "六三"
         su = b.get("su") or b.get("subject") or ""
         g = b.get("g") or b.get("grade") or 0
         v = b.get("v") or b.get("volume") or ""
         ed = b.get("ed") or b.get("edition") or ""
         ned = norm_ed(ed)
         for p in pack_index:
-            if p["stage"] == st and p["subject"] == su and p["grade"] == g and p["volume"] == v:
+            if p["stage"] == st and p["system"] == sy and p["subject"] == su and p["grade"] == g and p["volume"] == v:
                 ped = norm_ed(p["edition"])
                 if ped == ned:
                     return p

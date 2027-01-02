@@ -2,11 +2,11 @@
   "updated_at": "2027-01-02",
   "scope": "小学/初中/高中 全版本 语文、数学、英语",
   "total_books": 591,
-  "done_books": 24,
+  "done_books": 32,
   "tier_stats": {
     "1": {
       "total": 101,
-      "done": 24
+      "done": 32
     },
     "2": {
       "total": 262,
@@ -27,10 +27,10 @@
       "subject": "语文",
       "edition": "统编版",
       "source_path": "小学/语文/统编版/义务教育教科书·语文一年级上册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "小学-一年级上册-语文-统编版",
+      "lessons": 8,
+      "files": 16
     },
     {
       "tier": 1,
@@ -41,10 +41,10 @@
       "subject": "数学",
       "edition": "人教版",
       "source_path": "小学/数学/人教版/义务教育教科书 · 数学一年级上册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "小学-一年级上册-数学-人教版",
+      "lessons": 9,
+      "files": 18
     },
     {
       "tier": 1,
@@ -69,10 +69,10 @@
       "subject": "语文",
       "edition": "统编版",
       "source_path": "小学/语文/统编版/义务教育教科书·语文一年级下册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "小学-一年级下册-语文-统编版",
+      "lessons": 8,
+      "files": 16
     },
     {
       "tier": 1,
@@ -83,10 +83,10 @@
       "subject": "数学",
       "edition": "人教版",
       "source_path": "小学/数学/人教版/义务教育教科书·数学一年级下册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "小学-一年级下册-数学-人教版",
+      "lessons": 8,
+      "files": 16
     },
     {
       "tier": 1,
@@ -111,10 +111,10 @@
       "subject": "语文",
       "edition": "统编版",
       "source_path": "小学/语文/统编版/义务教育教科书·语文二年级上册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "小学-二年级上册-语文-统编版",
+      "lessons": 8,
+      "files": 16
     },
     {
       "tier": 1,
@@ -125,10 +125,10 @@
       "subject": "数学",
       "edition": "人教版",
       "source_path": "小学/数学/人教版/义务教育教科书 · 数学二年级上册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "小学-二年级上册-数学-人教版",
+      "lessons": 8,
+      "files": 16
     },
     {
       "tier": 1,
@@ -153,10 +153,10 @@
       "subject": "语文",
       "edition": "统编版",
       "source_path": "小学/语文/统编版/义务教育教科书·语文二年级下册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "小学-二年级下册-语文-统编版",
+      "lessons": 8,
+      "files": 16
     },
     {
       "tier": 1,
@@ -167,10 +167,10 @@
       "subject": "数学",
       "edition": "人教版",
       "source_path": "小学/数学/人教版/义务教育教科书·数学二年级下册.pdf",
-      "status": "pending",
-      "pack_id": "",
-      "lessons": 0,
-      "files": 0
+      "status": "done",
+      "pack_id": "小学-二年级下册-数学-人教版",
+      "lessons": 8,
+      "files": 16
     },
     {
       "tier": 1,

@@ -87,14 +87,42 @@ def main():
                             })
                     if not files:
                         continue
+                    if "五四" in stage:
+                        norm_stage = "初中"
+                        system = "五四"
+                    else:
+                        norm_stage = stage
+                        system = "六三"
                     cn_g = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
                     mg = re.search(r"([一二三四五六七八九])年级", grade_vol)
-                    grade_num = cn_g[mg.group(1)] if mg else (10 if "高一" in grade_vol else (11 if "高二" in grade_vol else (12 if "高三" in grade_vol else 0)))
-                    vol = "上册" if "上册" in grade_vol else ("下册" if "下册" in grade_vol else grade_vol)
+                    if mg:
+                        grade_num = cn_g[mg.group(1)]
+                    elif norm_stage == "高中":
+                        if "选择性必修第四册" in grade_vol or "高三" in grade_vol:
+                            grade_num = 12
+                        elif "选择性必修" in grade_vol or "高二" in grade_vol:
+                            grade_num = 11
+                        elif "必修" in grade_vol or "高一" in grade_vol:
+                            grade_num = 10
+                        else:
+                            grade_num = 0
+                    else:
+                        grade_num = 0
+                    if norm_stage == "高中":
+                        vol = grade_vol
+                    elif "全一册" in grade_vol:
+                        vol = "全一册"
+                    elif "上册" in grade_vol:
+                        vol = "上册"
+                    elif "下册" in grade_vol:
+                        vol = "下册"
+                    else:
+                        vol = grade_vol
                     pack_id = "%s-%s-%s-%s" % (stage, grade_vol, subject, edition)
                     manifest = {
                         "id": pack_id,
-                        "stage": stage,
+                        "stage": norm_stage,
+                        "system": system,
                         "grade": grade_num,
                         "volume": vol,
                         "grade_volume": grade_vol,
@@ -110,7 +138,8 @@ def main():
                         json.dump(manifest, mf, ensure_ascii=False, indent=2)
                     packs.append({
                         "id": pack_id,
-                        "stage": stage,
+                        "stage": norm_stage,
+                        "system": system,
                         "grade": grade_num,
                         "volume": vol,
                         "grade_volume": grade_vol,

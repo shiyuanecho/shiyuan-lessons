@@ -1,0 +1,201 @@
+{
+  "id": "小学-一年级上册-语文-统编版",
+  "stage": "小学",
+  "system": "六三",
+  "grade": 1,
+  "volume": "上册",
+  "grade_volume": "一年级上册",
+  "subject": "语文",
+  "edition": "统编版",
+  "units": [
+    "第二单元",
+    "第三单元",
+    "第四单元",
+    "第一单元",
+    "第六单元",
+    "第七单元",
+    "第八单元",
+    "第五单元"
+  ],
+  "updated_at": "2027-01-02",
+  "file_count": 16,
+  "total_bytes": 97358,
+  "files": [
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-语文-单韵母-a-o-e-i-u-ü-与声母-b-p-m-f-d-t-n-l-课前预习卡.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/preview/2027-01-02-语文-单韵母-a-o-e-i-u-ü-与声母-b-p-m-f-d-t-n-l-课前预习卡.md",
+      "title": "单韵母 a o e i u ü 与声母 b p m f d t n l · 课前预习卡",
+      "meta": "一年级上册 · 语文 · 统编版 · 第二单元·汉语拼音 · 课本 P20–P31 · 预制课本配套",
+      "bytes": 5469,
+      "sha256": "d470670f1ba2e94657cbd677e4e38abad071344c5f617fb78e4925b883864a0b"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-语文-声母-g-k-h-j-q-x-z-c-s-zh-ch-sh-r-y-w-课前预习卡.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/preview/2027-01-02-语文-声母-g-k-h-j-q-x-z-c-s-zh-ch-sh-r-y-w-课前预习卡.md",
+      "title": "声母 g k h j q x z c s zh ch sh r y w · 课前预习卡",
+      "meta": "一年级上册 · 语文 · 统编版 · 第三单元·汉语拼音 · 课本 P32–P44 · 预制课本配套",
+      "bytes": 5941,
+      "sha256": "ea80e476730998f6952b1e5ad86d73d3b9f8fce1c59440e049cf397ea35a92f7"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-语文-复韵母-ai-ei-ui-ao-ou-iu-ie-üe-er-与前后鼻韵母-课前预习卡.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/preview/2027-01-02-语文-复韵母-ai-ei-ui-ao-ou-iu-ie-üe-er-与前后鼻韵母-课前预习卡.md",
+      "title": "复韵母 ai ei ui ao ou iu ie üe er 与前后鼻韵母 · 课前预习卡",
+      "meta": "一年级上册 · 语文 · 统编版 · 第四单元·汉语拼音 · 课本 P45–P59 · 预制课本配套",
+      "bytes": 5916,
+      "sha256": "ac850d236ef5ff336090250c0310542cd70fbebb3debe96b5bc8f333876a9e1a"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-语文-天地人-金木水火土-口耳目手足与日月山川-课前预习卡.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/preview/2027-01-02-语文-天地人-金木水火土-口耳目手足与日月山川-课前预习卡.md",
+      "title": "天地人、金木水火土、口耳目手足与日月山川 · 课前预习卡",
+      "meta": "一年级上册 · 语文 · 统编版 · 我上学了与第一单元·识字 · 课本 P2–P19 · 预制课本配套",
+      "bytes": 5204,
+      "sha256": "cfcaebd44d5787e8efe3ebd07eef9bfb00b0a6a96df4d79563951b13b8ddb9aa"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-语文-对韵歌-日月明-小书包与升国旗-课前预习卡.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/preview/2027-01-02-语文-对韵歌-日月明-小书包与升国旗-课前预习卡.md",
+      "title": "对韵歌、日月明、小书包与升国旗 · 课前预习卡",
+      "meta": "一年级上册 · 语文 · 统编版 · 第六单元·识字 · 课本 P73–P83 · 预制课本配套",
+      "bytes": 6091,
+      "sha256": "392afa4985a29acedf3ff5c36e18c2be1e6504e7f4ed9f1a8e1ec13d2694eae1"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-语文-小小的船-影子-两件宝与语文园地七-课前预习卡.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/preview/2027-01-02-语文-小小的船-影子-两件宝与语文园地七-课前预习卡.md",
+      "title": "小小的船、影子、两件宝与语文园地七 · 课前预习卡",
+      "meta": "一年级上册 · 语文 · 统编版 · 第七单元·阅读 · 课本 P84–P94 · 预制课本配套",
+      "bytes": 6156,
+      "sha256": "6a5cebf6e79ae2758c8c738c7fc5cc67fc8e8b1cc4d3d612609fef8ecd7c7175"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-语文-比尾巴-乌鸦喝水-雨点儿与语文园地八-课前预习卡.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/preview/2027-01-02-语文-比尾巴-乌鸦喝水-雨点儿与语文园地八-课前预习卡.md",
+      "title": "比尾巴、乌鸦喝水、雨点儿与语文园地八 · 课前预习卡",
+      "meta": "一年级上册 · 语文 · 统编版 · 第八单元·阅读 · 课本 P95–P104 · 预制课本配套",
+      "bytes": 6072,
+      "sha256": "df4967eb8c4e2cf42bc01e0c6d96920f6e62d14589a906b27c1ca2766aa8dbfb"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-语文-秋天-江南-雪地里的小画家与四季-课前预习卡.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/preview/2027-01-02-语文-秋天-江南-雪地里的小画家与四季-课前预习卡.md",
+      "title": "秋天、江南、雪地里的小画家与四季 · 课前预习卡",
+      "meta": "一年级上册 · 语文 · 统编版 · 第五单元·阅读 · 课本 P60–P72 · 预制课本配套",
+      "bytes": 5545,
+      "sha256": "ab94027190dfa9f744699959b3e1fcb2afc2c90c5b1b19a7012480d9b942db30"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-语文-单韵母-a-o-e-i-u-ü-与声母-b-p-m-f-d-t-n-l-学课讲义.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/learn/2027-01-02-语文-单韵母-a-o-e-i-u-ü-与声母-b-p-m-f-d-t-n-l-学课讲义.md",
+      "title": "单韵母 a o e i u ü 与声母 b p m f d t n l · 新课讲义",
+      "meta": "一年级上册 · 语文 · 统编版 · 第二单元·汉语拼音 · 课本 P20–P31 · 预制课本配套",
+      "bytes": 5586,
+      "sha256": "9791e8cb2c2bddb44dd2a457f96fbd89d11f83d8d7031cfa2729ff0bf8f1bfa1"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-语文-声母-g-k-h-j-q-x-z-c-s-zh-ch-sh-r-y-w-学课讲义.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/learn/2027-01-02-语文-声母-g-k-h-j-q-x-z-c-s-zh-ch-sh-r-y-w-学课讲义.md",
+      "title": "声母 g k h j q x z c s zh ch sh r y w · 新课讲义",
+      "meta": "一年级上册 · 语文 · 统编版 · 第三单元·汉语拼音 · 课本 P32–P44 · 预制课本配套",
+      "bytes": 6151,
+      "sha256": "058027449d49a76d37bbda112f18d434b019fe48b65ca3b93a4901ec409f9935"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-语文-复韵母-ai-ei-ui-ao-ou-iu-ie-üe-er-与前后鼻韵母-学课讲义.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/learn/2027-01-02-语文-复韵母-ai-ei-ui-ao-ou-iu-ie-üe-er-与前后鼻韵母-学课讲义.md",
+      "title": "复韵母 ai ei ui ao ou iu ie üe er 与前后鼻韵母 · 新课讲义",
+      "meta": "一年级上册 · 语文 · 统编版 · 第四单元·汉语拼音 · 课本 P45–P59 · 预制课本配套",
+      "bytes": 6418,
+      "sha256": "d4c4dff7b28cd1c312f8f8f38ce11b40b4407fe6e90e4fb23e5b54c2be7dd0b4"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-语文-天地人-金木水火土-口耳目手足与日月山川-学课讲义.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/learn/2027-01-02-语文-天地人-金木水火土-口耳目手足与日月山川-学课讲义.md",
+      "title": "天地人、金木水火土、口耳目手足与日月山川 · 新课讲义",
+      "meta": "一年级上册 · 语文 · 统编版 · 我上学了与第一单元·识字 · 课本 P2–P19 · 预制课本配套",
+      "bytes": 5453,
+      "sha256": "931942fe2b1f4ed98c44af2157902bdf71d89057bd5e0b071f5187eb98ba575f"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-语文-对韵歌-日月明-小书包与升国旗-学课讲义.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/learn/2027-01-02-语文-对韵歌-日月明-小书包与升国旗-学课讲义.md",
+      "title": "对韵歌、日月明、小书包与升国旗 · 新课讲义",
+      "meta": "一年级上册 · 语文 · 统编版 · 第六单元·识字 · 课本 P73–P83 · 预制课本配套",
+      "bytes": 6851,
+      "sha256": "8648d461d945f9495a7b241f9ab1fb1b4821f40042ace326b1e2acd49c2dbeb5"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-语文-小小的船-影子-两件宝与语文园地七-学课讲义.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/learn/2027-01-02-语文-小小的船-影子-两件宝与语文园地七-学课讲义.md",
+      "title": "小小的船、影子、两件宝与语文园地七 · 新课讲义",
+      "meta": "一年级上册 · 语文 · 统编版 · 第七单元·阅读 · 课本 P84–P94 · 预制课本配套",
+      "bytes": 6619,
+      "sha256": "639e18054fe3ac59d970b1ceb45925e88e84166d7785eb13c18e5e296e3ba58d"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-语文-比尾巴-乌鸦喝水-雨点儿与语文园地八-学课讲义.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/learn/2027-01-02-语文-比尾巴-乌鸦喝水-雨点儿与语文园地八-学课讲义.md",
+      "title": "比尾巴、乌鸦喝水、雨点儿与语文园地八 · 新课讲义",
+      "meta": "一年级上册 · 语文 · 统编版 · 第八单元·阅读 · 课本 P95–P104 · 预制课本配套",
+      "bytes": 7269,
+      "sha256": "e31cf557b0521ff031cbf0c2a9581a50095320799bcdc7e04186a06d8db1217f"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-语文-秋天-江南-雪地里的小画家与四季-学课讲义.md",
+      "rel": "packs/小学/一年级上册/语文/统编版/learn/2027-01-02-语文-秋天-江南-雪地里的小画家与四季-学课讲义.md",
+      "title": "秋天、江南、雪地里的小画家与四季 · 新课讲义",
+      "meta": "一年级上册 · 语文 · 统编版 · 第五单元·阅读 · 课本 P60–P72 · 预制课本配套",
+      "bytes": 6617,
+      "sha256": "ef6a7819ada078d88e3976e8aa07c2cda9dbe702b7a6fc62b8fa04f202e0359b"
+    }
+  ]
+}
