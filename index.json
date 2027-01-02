@@ -1,9 +1,9 @@
 {
   "repo": "shiyuanecho/shiyuan-lessons",
   "updated_at": "2027-01-02",
-  "pack_count": 18,
-  "total_files": 1126,
-  "total_bytes": 7611133,
+  "pack_count": 21,
+  "total_files": 1252,
+  "total_bytes": 8523561,
   "packs": [
     {
       "id": "小学-三年级上册-数学-人教版",
@@ -281,6 +281,74 @@
       "manifest": "packs/小学/五年级下册/语文/统编版/manifest.json",
       "file_count": 52,
       "total_bytes": 430886,
+      "preview_count": 26,
+      "learn_count": 26
+    },
+    {
+      "id": "小学-六年级上册-数学-人教版",
+      "stage": "小学",
+      "grade": 6,
+      "volume": "上册",
+      "grade_volume": "六年级上册",
+      "subject": "数学",
+      "edition": "人教版",
+      "units": [
+        "第三单元",
+        "第二单元",
+        "第四单元",
+        "第六单元",
+        "第一单元",
+        "第五单元"
+      ],
+      "manifest": "packs/小学/六年级上册/数学/人教版/manifest.json",
+      "file_count": 36,
+      "total_bytes": 234804,
+      "preview_count": 18,
+      "learn_count": 18
+    },
+    {
+      "id": "小学-六年级上册-英语-人教版PEP三年级起点",
+      "stage": "小学",
+      "grade": 6,
+      "volume": "上册",
+      "grade_volume": "六年级上册",
+      "subject": "英语",
+      "edition": "人教版PEP三年级起点",
+      "units": [
+        "Unit 1 Amazing places",
+        "Unit 6 Energy, nature and us",
+        "Unit 5 Exploring space",
+        "Unit 2 Getting together",
+        "Unit 3 Healthy life",
+        "Unit 4 Managing money well"
+      ],
+      "manifest": "packs/小学/六年级上册/英语/人教版PEP三年级起点/manifest.json",
+      "file_count": 38,
+      "total_bytes": 278290,
+      "preview_count": 19,
+      "learn_count": 19
+    },
+    {
+      "id": "小学-六年级上册-语文-统编版",
+      "stage": "小学",
+      "grade": 6,
+      "volume": "上册",
+      "grade_volume": "六年级上册",
+      "subject": "语文",
+      "edition": "统编版",
+      "units": [
+        "第一单元",
+        "第二单元",
+        "第八单元",
+        "第七单元",
+        "第五单元",
+        "第六单元",
+        "第四单元",
+        "第三单元"
+      ],
+      "manifest": "packs/小学/六年级上册/语文/统编版/manifest.json",
+      "file_count": 52,
+      "total_bytes": 399334,
       "preview_count": 26,
       "learn_count": 26
     },
