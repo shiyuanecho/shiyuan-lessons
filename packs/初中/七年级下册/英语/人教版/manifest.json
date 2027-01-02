@@ -1,0 +1,201 @@
+{
+  "id": "初中-七年级下册-英语-人教版",
+  "stage": "初中",
+  "system": "六三",
+  "grade": 7,
+  "volume": "下册",
+  "grade_volume": "七年级下册",
+  "subject": "英语",
+  "edition": "人教版",
+  "units": [
+    "Unit 1 Animal Friends",
+    "Unit 2 No Rules, No Order",
+    "Unit 3 Keep Fit",
+    "Unit 4 Eat Well",
+    "Unit 5 Here and Now",
+    "Unit 6 Rain or Shine",
+    "Unit 7 A Day to Remember",
+    "Unit 8 Once upon a Time"
+  ],
+  "updated_at": "2027-01-02",
+  "file_count": 16,
+  "total_bytes": 129230,
+  "files": [
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-1-Animal-Friends-Wh-疑问句-形容词与名词复数-课前预习卡.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/preview/2027-01-02-英语-Unit-1-Animal-Friends-Wh-疑问句-形容词与名词复数-课前预习卡.md",
+      "title": "Unit 1：Animal Friends（Wh- 疑问句、形容词与名词复数） · 课前预习卡",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 1 Animal Friends · 课本 P1–P8 · 预制课本配套",
+      "bytes": 7148,
+      "sha256": "7476513e14ec1c5b60fbedfe1ac4c94ae463d20412b486a27c3594920b48a938"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-2-No-Rules,-No-Order-祈使句与情态动词-can-have-to-must-课前预习卡.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/preview/2027-01-02-英语-Unit-2-No-Rules,-No-Order-祈使句与情态动词-can-have-to-must-课前预习卡.md",
+      "title": "Unit 2：No Rules, No Order（祈使句与情态动词 can/have to/must） · 课前预习卡",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 2 No Rules, No Order · 课本 P9–P16 · 预制课本配套",
+      "bytes": 6865,
+      "sha256": "d8349193188fc84c4122b18370b8a2ad8aaeed3f2400e7b385ec3f873f782e2a"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-3-Keep-Fit-名词性物主代词与频率副词-课前预习卡.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/preview/2027-01-02-英语-Unit-3-Keep-Fit-名词性物主代词与频率副词-课前预习卡.md",
+      "title": "Unit 3：Keep Fit（名词性物主代词与频率副词） · 课前预习卡",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 3 Keep Fit · 课本 P17–P24 · 预制课本配套",
+      "bytes": 7294,
+      "sha256": "c8b4693e5783ef773d2d775ec04851875fa0cf8219759d2d5b686c3c979ced9d"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-4-Eat-Well-选择疑问句与可数-不可数名词-课前预习卡.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/preview/2027-01-02-英语-Unit-4-Eat-Well-选择疑问句与可数-不可数名词-课前预习卡.md",
+      "title": "Unit 4：Eat Well（选择疑问句与可数/不可数名词） · 课前预习卡",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 4 Eat Well · 课本 P25–P32 · 预制课本配套",
+      "bytes": 7600,
+      "sha256": "d933c969a642ec5dc3c394e2ab8eea9bd53712d939e498dbbde928c9390fb3f3"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-5-Here-and-Now-现在进行时-1-结构与电话交际-课前预习卡.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/preview/2027-01-02-英语-Unit-5-Here-and-Now-现在进行时-1-结构与电话交际-课前预习卡.md",
+      "title": "Unit 5：Here and Now（现在进行时 1：结构与电话交际） · 课前预习卡",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 5 Here and Now · 课本 P33–P40 · 预制课本配套",
+      "bytes": 7278,
+      "sha256": "b22504be3f36912a73957fa4d9aeda1a60e936e866188f5bca7bd811fed75478"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-6-Rain-or-Shine-现在进行时-2-与一般现在时对比-课前预习卡.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/preview/2027-01-02-英语-Unit-6-Rain-or-Shine-现在进行时-2-与一般现在时对比-课前预习卡.md",
+      "title": "Unit 6：Rain or Shine（现在进行时 2 与一般现在时对比） · 课前预习卡",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 6 Rain or Shine · 课本 P41–P48 · 预制课本配套",
+      "bytes": 7840,
+      "sha256": "28229e732fb2dceea3312bbf8c0de4733d78d93ae9f20de654bea5ff8167f0c1"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-7-A-Day-to-Remember-一般过去时-1-规则与不规则变化-课前预习卡.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/preview/2027-01-02-英语-Unit-7-A-Day-to-Remember-一般过去时-1-规则与不规则变化-课前预习卡.md",
+      "title": "Unit 7：A Day to Remember（一般过去时 1：规则与不规则变化） · 课前预习卡",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 7 A Day to Remember · 课本 P49–P56 · 预制课本配套",
+      "bytes": 7899,
+      "sha256": "a31e987e79272fc9901b40333f9ecf77bc48b8034846c045a8467c5873b79f53"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-8-Once-upon-a-Time-一般过去时-2-叙事与故事续写-课前预习卡.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/preview/2027-01-02-英语-Unit-8-Once-upon-a-Time-一般过去时-2-叙事与故事续写-课前预习卡.md",
+      "title": "Unit 8：Once upon a Time（一般过去时 2：叙事与故事续写） · 课前预习卡",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 8 Once upon a Time · 课本 P57–P65 · 预制课本配套",
+      "bytes": 8015,
+      "sha256": "ad1d5bb84fd6cb17fdecfae2f69954c7e62ff3d782600dac135b630fbc25622a"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-1-Animal-Friends-Wh-疑问句-形容词与名词复数-学课讲义.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/learn/2027-01-02-英语-Unit-1-Animal-Friends-Wh-疑问句-形容词与名词复数-学课讲义.md",
+      "title": "Unit 1：Animal Friends（Wh- 疑问句、形容词与名词复数） · 新课讲义",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 1 Animal Friends · 课本 P1–P8 · 预制课本配套",
+      "bytes": 7984,
+      "sha256": "7335d8c4aa6af91f61e081a8685e25e05c88bae510fb87c4b64d62105df0f800"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-2-No-Rules,-No-Order-祈使句与情态动词-can-have-to-must-学课讲义.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/learn/2027-01-02-英语-Unit-2-No-Rules,-No-Order-祈使句与情态动词-can-have-to-must-学课讲义.md",
+      "title": "Unit 2：No Rules, No Order（祈使句与情态动词 can/have to/must） · 新课讲义",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 2 No Rules, No Order · 课本 P9–P16 · 预制课本配套",
+      "bytes": 8127,
+      "sha256": "e91caf09b611d2ad84cebc99189b011e0c4b376ee154d0750697bed0c401a229"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-3-Keep-Fit-名词性物主代词与频率副词-学课讲义.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/learn/2027-01-02-英语-Unit-3-Keep-Fit-名词性物主代词与频率副词-学课讲义.md",
+      "title": "Unit 3：Keep Fit（名词性物主代词与频率副词） · 新课讲义",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 3 Keep Fit · 课本 P17–P24 · 预制课本配套",
+      "bytes": 8447,
+      "sha256": "34861468d6bbde82a03ec0fae6f48f16278d3f1309f31ea66ba27cd67232db62"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-4-Eat-Well-选择疑问句与可数-不可数名词-学课讲义.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/learn/2027-01-02-英语-Unit-4-Eat-Well-选择疑问句与可数-不可数名词-学课讲义.md",
+      "title": "Unit 4：Eat Well（选择疑问句与可数/不可数名词） · 新课讲义",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 4 Eat Well · 课本 P25–P32 · 预制课本配套",
+      "bytes": 8942,
+      "sha256": "a2c285ae0915102fea469c6cd80fd7b5c773a233e8f8f93756ee31c3d7c39a81"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-5-Here-and-Now-现在进行时-1-结构与电话交际-学课讲义.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/learn/2027-01-02-英语-Unit-5-Here-and-Now-现在进行时-1-结构与电话交际-学课讲义.md",
+      "title": "Unit 5：Here and Now（现在进行时 1：结构与电话交际） · 新课讲义",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 5 Here and Now · 课本 P33–P40 · 预制课本配套",
+      "bytes": 7982,
+      "sha256": "73f6b752c10568913bb68d0162e302185343f616b18c4e1120082e5b0ddcb394"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-6-Rain-or-Shine-现在进行时-2-与一般现在时对比-学课讲义.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/learn/2027-01-02-英语-Unit-6-Rain-or-Shine-现在进行时-2-与一般现在时对比-学课讲义.md",
+      "title": "Unit 6：Rain or Shine（现在进行时 2 与一般现在时对比） · 新课讲义",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 6 Rain or Shine · 课本 P41–P48 · 预制课本配套",
+      "bytes": 8753,
+      "sha256": "82038f71a279c8ea1efda0896b3d0961b87f536d061ddf43eb158064561d5d3d"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-7-A-Day-to-Remember-一般过去时-1-规则与不规则变化-学课讲义.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/learn/2027-01-02-英语-Unit-7-A-Day-to-Remember-一般过去时-1-规则与不规则变化-学课讲义.md",
+      "title": "Unit 7：A Day to Remember（一般过去时 1：规则与不规则变化） · 新课讲义",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 7 A Day to Remember · 课本 P49–P56 · 预制课本配套",
+      "bytes": 9334,
+      "sha256": "44fcc7a6a70de197ecf6f876fb70ef98f550944c8c8feb19b58e9767de642991"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-8-Once-upon-a-Time-一般过去时-2-叙事与故事续写-学课讲义.md",
+      "rel": "packs/初中/七年级下册/英语/人教版/learn/2027-01-02-英语-Unit-8-Once-upon-a-Time-一般过去时-2-叙事与故事续写-学课讲义.md",
+      "title": "Unit 8：Once upon a Time（一般过去时 2：叙事与故事续写） · 新课讲义",
+      "meta": "七年级下册 · 英语 · 人教版 · Unit 8 Once upon a Time · 课本 P57–P65 · 预制课本配套",
+      "bytes": 9722,
+      "sha256": "fd0dbd00011ef04170920dcb8056d760dc394b5e15626e358883d4dfdcd275f4"
+    }
+  ]
+}

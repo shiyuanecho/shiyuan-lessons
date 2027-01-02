@@ -1,0 +1,200 @@
+{
+  "id": "初中-七年级上册-英语-人教版",
+  "stage": "初中",
+  "system": "六三",
+  "grade": 7,
+  "volume": "上册",
+  "grade_volume": "七年级上册",
+  "subject": "英语",
+  "edition": "人教版",
+  "units": [
+    "Unit 1 You and Me",
+    "Unit 2 We're Family!",
+    "Unit 3 My School",
+    "Unit 4 My Favourite Subject",
+    "Unit 5 Fun Clubs",
+    "Unit 6 A Day in the Life",
+    "Unit 7 Happy Birthday!"
+  ],
+  "updated_at": "2027-01-02",
+  "file_count": 16,
+  "total_bytes": 122575,
+  "files": [
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Starter-Units-1–3-Hello-Keep-Tidy-Welcome-课前预习卡.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/preview/2027-01-02-英语-Starter-Units-1–3-Hello-Keep-Tidy-Welcome-课前预习卡.md",
+      "title": "Starter Units 1–3：Hello! / Keep Tidy! / Welcome! · 课前预习卡",
+      "meta": "七年级上册 · 英语 · 人教版 · Starter Units 1–3 · 课本 P1–P18 · 预制课本配套",
+      "bytes": 6309,
+      "sha256": "5270a9a1b4a56b385397880f77b0ab689222ae48c829a24b2c6a4b8625999f8a"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-1-You-and-Me-一般现在时-be-与人称代词-课前预习卡.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/preview/2027-01-02-英语-Unit-1-You-and-Me-一般现在时-be-与人称代词-课前预习卡.md",
+      "title": "Unit 1：You and Me（一般现在时 be 与人称代词） · 课前预习卡",
+      "meta": "七年级上册 · 英语 · 人教版 · Unit 1 You and Me · 课本 P19–P26 · 预制课本配套",
+      "bytes": 6145,
+      "sha256": "5ff120b72a3e2fea8df6922129a82fe0813e7c291378a3b5c1378f9ae8ce4650"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-2-We're-Family-实义动词一般现在时与名词所有格-课前预习卡.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/preview/2027-01-02-英语-Unit-2-We're-Family-实义动词一般现在时与名词所有格-课前预习卡.md",
+      "title": "Unit 2：We're Family!（实义动词一般现在时与名词所有格） · 课前预习卡",
+      "meta": "七年级上册 · 英语 · 人教版 · Unit 2 We're Family! · 课本 P27–P34 · 预制课本配套",
+      "bytes": 6496,
+      "sha256": "2019ab84240af9ac6b72349bf25c17aa986e1fcc1128482f0f57a52c1c3b89f6"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-3-My-School-There-be-句型与方位介词-课前预习卡.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/preview/2027-01-02-英语-Unit-3-My-School-There-be-句型与方位介词-课前预习卡.md",
+      "title": "Unit 3：My School（There be 句型与方位介词） · 课前预习卡",
+      "meta": "七年级上册 · 英语 · 人教版 · Unit 3 My School · 课本 P35–P42 · 预制课本配套",
+      "bytes": 6908,
+      "sha256": "d73a2d03b514409d0b099c56b9c91e20bd083b451028f714a875d4286f42fa71"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-4-My-Favourite-Subject-连词-and,-but,-because-课前预习卡.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/preview/2027-01-02-英语-Unit-4-My-Favourite-Subject-连词-and,-but,-because-课前预习卡.md",
+      "title": "Unit 4：My Favourite Subject（连词 and, but, because） · 课前预习卡",
+      "meta": "七年级上册 · 英语 · 人教版 · Unit 4 My Favourite Subject · 课本 P43–P50 · 预制课本配套",
+      "bytes": 7307,
+      "sha256": "434fa2f77bb154584a3c1813ec11730cf3ab37e67dfb0b54d0ffc48497bc6e47"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-5-Fun-Clubs-情态动词-can-表能力-课前预习卡.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/preview/2027-01-02-英语-Unit-5-Fun-Clubs-情态动词-can-表能力-课前预习卡.md",
+      "title": "Unit 5：Fun Clubs（情态动词 can 表能力） · 课前预习卡",
+      "meta": "七年级上册 · 英语 · 人教版 · Unit 5 Fun Clubs · 课本 P51–P58 · 预制课本配套",
+      "bytes": 7384,
+      "sha256": "f8f003f65e95489990afd3496a1029792ad0a9989fc6700e826bbd4e281fd9a1"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-6-A-Day-in-the-Life-时间表达与-Wh-特殊疑问句-课前预习卡.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/preview/2027-01-02-英语-Unit-6-A-Day-in-the-Life-时间表达与-Wh-特殊疑问句-课前预习卡.md",
+      "title": "Unit 6：A Day in the Life（时间表达与 Wh- 特殊疑问句） · 课前预习卡",
+      "meta": "七年级上册 · 英语 · 人教版 · Unit 6 A Day in the Life · 课本 P59–P66 · 预制课本配套",
+      "bytes": 7757,
+      "sha256": "aa6ec8544ce58bd7b21d1b682333914cf955b2eac662a93ec2ee1500f621b924"
+    },
+    {
+      "kind": "preview",
+      "kind_label": "课前预习卡",
+      "target_folder": "预习卡",
+      "filename": "2027-01-02-英语-Unit-7-Happy-Birthday-序数词-日期与-how-many-much-购物-课前预习卡.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/preview/2027-01-02-英语-Unit-7-Happy-Birthday-序数词-日期与-how-many-much-购物-课前预习卡.md",
+      "title": "Unit 7：Happy Birthday!（序数词、日期与 how many/much 购物） · 课前预习卡",
+      "meta": "七年级上册 · 英语 · 人教版 · Unit 7 Happy Birthday! · 课本 P67–P75 · 预制课本配套",
+      "bytes": 7876,
+      "sha256": "d38a7bc840dd62adcc3fdaffcb3b25c0936f48ad398c6f1d04be4b0621e305c9"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Starter-Units-1–3-Hello-Keep-Tidy-Welcome-学课讲义.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/learn/2027-01-02-英语-Starter-Units-1–3-Hello-Keep-Tidy-Welcome-学课讲义.md",
+      "title": "Starter Units 1–3：Hello! / Keep Tidy! / Welcome! · 新课讲义",
+      "meta": "七年级上册 · 英语 · 人教版 · Starter Units 1–3 · 课本 P1–P18 · 预制课本配套",
+      "bytes": 7332,
+      "sha256": "38b91aa0aa1cfc3d01257f700f4f76a75220b5fc950769cc0dd6021c326bd733"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-1-You-and-Me-一般现在时-be-与人称代词-学课讲义.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/learn/2027-01-02-英语-Unit-1-You-and-Me-一般现在时-be-与人称代词-学课讲义.md",
+      "title": "Unit 1：You and Me（一般现在时 be 与人称代词） · 新课讲义",
+      "meta": "七年级上册 · 英语 · 人教版 · Unit 1 You and Me · 课本 P19–P26 · 预制课本配套",
+      "bytes": 7220,
+      "sha256": "3cf2446f611f43e1486b8003a895a98a3102e237687aa647b2e4da6b9488c3ad"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-2-We're-Family-实义动词一般现在时与名词所有格-学课讲义.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/learn/2027-01-02-英语-Unit-2-We're-Family-实义动词一般现在时与名词所有格-学课讲义.md",
+      "title": "Unit 2：We're Family!（实义动词一般现在时与名词所有格） · 新课讲义",
+      "meta": "七年级上册 · 英语 · 人教版 · Unit 2 We're Family! · 课本 P27–P34 · 预制课本配套",
+      "bytes": 8086,
+      "sha256": "93e0400c3c82ffeb7df3ed172be4613fbd6ff1c8e33f097fc5ea27929852d3df"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-3-My-School-There-be-句型与方位介词-学课讲义.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/learn/2027-01-02-英语-Unit-3-My-School-There-be-句型与方位介词-学课讲义.md",
+      "title": "Unit 3：My School（There be 句型与方位介词） · 新课讲义",
+      "meta": "七年级上册 · 英语 · 人教版 · Unit 3 My School · 课本 P35–P42 · 预制课本配套",
+      "bytes": 7990,
+      "sha256": "66a14dc0d989e5622f5d23642046209556dc9e1c083e8fa0b6a2e2c05155647e"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-4-My-Favourite-Subject-连词-and,-but,-because-学课讲义.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/learn/2027-01-02-英语-Unit-4-My-Favourite-Subject-连词-and,-but,-because-学课讲义.md",
+      "title": "Unit 4：My Favourite Subject（连词 and, but, because） · 新课讲义",
+      "meta": "七年级上册 · 英语 · 人教版 · Unit 4 My Favourite Subject · 课本 P43–P50 · 预制课本配套",
+      "bytes": 8536,
+      "sha256": "d0172fff2c16d92757c08f6c0f8143243b8d2c2b91b0a16337ebce329713e776"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-5-Fun-Clubs-情态动词-can-表能力-学课讲义.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/learn/2027-01-02-英语-Unit-5-Fun-Clubs-情态动词-can-表能力-学课讲义.md",
+      "title": "Unit 5：Fun Clubs（情态动词 can 表能力） · 新课讲义",
+      "meta": "七年级上册 · 英语 · 人教版 · Unit 5 Fun Clubs · 课本 P51–P58 · 预制课本配套",
+      "bytes": 8777,
+      "sha256": "c80e4e2190e4cd31b07a47632b549e81eb3cc2536db361e81d20bd84c534f692"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-6-A-Day-in-the-Life-时间表达与-Wh-特殊疑问句-学课讲义.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/learn/2027-01-02-英语-Unit-6-A-Day-in-the-Life-时间表达与-Wh-特殊疑问句-学课讲义.md",
+      "title": "Unit 6：A Day in the Life（时间表达与 Wh- 特殊疑问句） · 新课讲义",
+      "meta": "七年级上册 · 英语 · 人教版 · Unit 6 A Day in the Life · 课本 P59–P66 · 预制课本配套",
+      "bytes": 9172,
+      "sha256": "17584052a59343278a146de7b28c41aa593c4e2384022a85c243bf38a4482c9c"
+    },
+    {
+      "kind": "learn",
+      "kind_label": "学课讲义",
+      "target_folder": "学课记录",
+      "filename": "2027-01-02-英语-Unit-7-Happy-Birthday-序数词-日期与-how-many-much-购物-学课讲义.md",
+      "rel": "packs/初中/七年级上册/英语/人教版/learn/2027-01-02-英语-Unit-7-Happy-Birthday-序数词-日期与-how-many-much-购物-学课讲义.md",
+      "title": "Unit 7：Happy Birthday!（序数词、日期与 how many/much 购物） · 新课讲义",
+      "meta": "七年级上册 · 英语 · 人教版 · Unit 7 Happy Birthday! · 课本 P67–P75 · 预制课本配套",
+      "bytes": 9280,
+      "sha256": "6f97fcf8f20851f45eddc864b8bf58d3b6e64ab317d8aa216348277bd8db1b99"
+    }
+  ]
+}
